@@ -1,0 +1,3361 @@
+<?xml version="1.0" encoding='utf-8'?>
+<TEI xml:lang="fr">
+<teiHeader>
+	<fileDesc>
+		<titleStmt>
+			<title>LE GENTILHOMME DE BEAUCE, COMÉDIE</title>
+			<author type="texte" ISNI="0000 0001 0907 1137">Antoine Jacob dit MONTFLEURY (1639-1685)</author>
+		</titleStmt>
+		<publicationStmt>	
+			<editor>Texte présenté, établi et annoté par Élodie BÉNARD Mémoire de maîtrise, sous la direction de M. le professeur Georges FORESTIER Université Paris IV-Sorbonne 2004-2005;</editor>
+			<publisher>publié par Paul FIEVRE, décembre 2024.</publisher>
+			<idno>MONTFLEURY_GENTILHOMMEDEBEAUCE</idno>
+			<rights>Creative Commons BY-NC-SA</rights>
+		</publicationStmt>
+		<SourceDesc>
+			<genre>Comédie</genre>
+			<inspiration>moeurs françaises</inspiration>
+			<structure>Cinq actes</structure>
+			<type>vers</type>
+			<periode>1661-1670</periode>
+			<taille>1500-1750</taille>
+			<permalien cote="BnF RLR RES P-YF-445 (2)">https://gallica.bnf.fr/ark:/12148/btv1b8622104q</permalien>
+		</SourceDesc>
+	</fileDesc>
+</teiHeader>
+<text>
+	<front>
+		<docTitle>
+			<titlePart type="main">LE GENTILHOMME DE BEAUCE</titlePart>
+			<titlePart type="sub">COMÉDIE</titlePart>
+		</docTitle> 
+		<docDate value='1670'>M. DC. LXX. Avec Privilège du Roi.</docDate>
+		<docAuthor id="MONTFLEURY, Antoine Jacob dit">PAR A.J. MONTFLEURY</docAuthor>
+		<performance>
+			<premiere date='1661' location='Hôtel de Bourgogne'>Représenté pour la première fois, au théâtre de l'Hôtel de Bourgogne, en 1661.</premiere>
+		</performance>
+
+		<docImprint>
+			<privilege id='1670-09-07'><head>Extrait du privilège du Roi</head>
+				<p>Par grâce et privilège du Roi, donné à Paris le 7 jour de Septembre 1670. Signé par le Roi en son Conseil, LE ROUGE : Il est permis au SIEUR MONTFLEURY de faire imprimer, vendre et débiter une pièce de Théâtre intitulée, Le Gentilhomme de Beauce, fait par ledit sieur de MontFleury ; Et ce durant le temps de cinq ans, à commencer du jour qu'il fera achevé d'imprimer pour la première fois : Et défenses sont faites à tous libraires et imprimeurs, d'imprimer, faire imprimer, vendre et débiter ladite pièce, sans le consentement de l'exposant, ou de ceux qui auront droit de lui, à peine de cinq cens livres d'amende, confiscation des exemplaires contrefaits, et de tous dépens, dommages et intérêts, ainsi qu'il est porté plus au long par ledit privilège. </p>
+				<p>Et ledit sieur de MontFleury a cédé son droit de Privilège à Anne David Femme de Jean Ribou, suivant l'accord fait entr'eux.</p>
+				<p>Registré sur le Livre de la Communauté, suivant l'Arrest de la Cour de Parlement, le 18 Septembre 1670.</p>
+				<p>Signé, L. SEVESTRE, Syndic.</p>
+				<p>Les Exemplaires ont esté fournis.</p>
+				<printer id="RIBOU">À PARIS, Chez JEAN RIBOU, au Palais, vis-à-vis la porte de l'Église de la Sainte Chapelle, à l'image Saint Loüis.</printer>
+			</privilege> 
+			<acheveImprime id='1670-09-18'>Achevé d'imprimer pour la premiere fois le 18 jour de Septembre 1670.</acheveImprime>
+			<editor id='BARBIN'>À PARIS, Chez CLAUDE BARBIN, au Palais, sur le second perron de la Sainte Chapelle.</editor>
+		</docImprint>
+	<div type="dedicace"><adresse>À LEURS ALTESSES SERENISSIMES MESSEIGNEURS LES PRINCES DE BRUNSWIK ET DE LUNEBOURG.</adresse>
+		<head>MESSEIGNEURS,</head>
+		<p>Ne Vous étonnez pas de l'hommage que le Gentilhomme de Beauce va rendre à vos ALTESSES SERENISSIMES, ce campagnard est tellement fier du bonheur qu'il eu de paraître aux yeux de notre Grand Monarque, qu'il ne peut s'imaginer qu'il soit tout-à-fait indigne de paraître aux vôtres, quelque soin que je prenne à l'en détourner, je me vois contraint de l'abandonner à son opiniâtreté ; et quelque réflexion que je fasse sur ses défauts, je ne puis me dispenser de donner quelque chose à mon zèle : Je me suis en vain efforcé de mettre devant ses yeux tout ce qui le devait intimider, de lui dire qu'il allait s'exposer aux yeux de trois Princes si éclairés, si galants et si accomplis, que l'ouvrage le plus parfait mériterait à peine l'honneur de leur être offert, et que si l'indulgence qu'on a eue pour lui à Paris, l'a fait trouver supportable ; le juste discernement que vos ALTESSES SERENISSIMES savent faire de toutes choses, lui devait faire perdre l'envie de sortir de son pays. Ces considérations l'auraient peut-être fait rentrer en lui-même, si les merveilles que la renommée publié ici de vous chaque jour, ne lui avoient donné autant de curiosité que d'étonnement : Il a su par sa voix que l'Allemagne a produit en vos A.S. trois Princes aussi Illustres par leur mérite que considérables par leur Rang, aussi redoutables par leur Valeur, que Glorieux par leurs Victoires, aussi admirables par leur Prudence, que étonnants par la vivacité de leur Esprit, et aussi remarquables par leur Magnificence qu'extraordinaires par leur générosité. Il a su que la bonté vous est aussi naturelle que la justice, et n'a pu s'imaginer que la facilité que vous avez à connaître les défauts, détruise en vos A.S, le penchant qu'elles ont à les excuser. Voilà le digne sujet de son empressement, voilà ce qui peut justifier sa hardiesse ; et j'ose dire sans la vouloir autoriser, que la curiosité n'est pas tout-à-fait blâmable quand elle est aussi bien fondée. En effet, MESSEIGNEURS, ce n'est qu'en votre seule Cour où la nature prodigue de Héros, fait voir en trois Illustres Frères, trois Princes dont l'union et les Vertus éclatantes donne de l'admiration à tout le reste du Monde ; ce n'est qu'en vos A.S. que le Ciel a doué trois Frères de tout ce qui peut rendre trois Princes également parfaits, et ce n'est qu'à chacun de vous seuls en particulier, à qui le Ciel a donné deux Princes et deux Héros pour Frères. Je sais bien que je me pouvais empêcher d'avoir part à la témérité du Provincial que je vous offre, que je lui pouvais refuser mon aveu, et que si son bonheur le conduisait en Allemagne, je le pouvais laisser aller en vagabond, en une Cour où ses défauts ne peuvent avoir que vos bontés pour asile : Mais si la raison me le conseillait, ma reconnaissance n'a pu s'y résoudre, et les bienfaits que vous avez tous si généreusement répandus sur une partie de notre famille, vous ont tellement acquis l'autre, que j'aime mieux vous faire un présent si peu digne de vous, que de ne pas publier par tout la passion respectueuse avec laquelle je suis,</p>
+		<p>DE VOS ALTESSES SERENISSIMES,</p>
+		<p>MESSEIGNEURS,</p>
+		<p>Le très humble et très obéissant serviteur.</p>
+		<p>MONTFLEURY.</p>
+	</div>
+	<castList><head>NOM DES ACTEURS.</head>
+		<castItem><role id="MONSIEUR DE COUTRE-VILLE" sex="1" type="H" statut="aristocrate" age="A" stat_amour=''>MONSIEUR DE COUTRE-VILLE</role>, Gentilhomme Beauceron, Amant de Climène.</castItem>
+		<castItem><role id="CLIMÈNE" sex="2" type="H" statut="bourgeois" age="A" stat_amour=''>CLIMÈNE</role>.</castItem>
+		<castItem><role id="LÉANDRE" sex="1" type="H" statut="bourgeois" age="A" stat_amour=''>LÉANDRE</role>, Amant de Climène.</castItem>
+		<castItem><role id="LE BASQUE" sex="1" type="H" statut="valet" age="A" stat_amour=''>LE BASQUE</role>, valet de Léandre.</castItem>
+		<castItem><role id="BÉATRIX" sex="2" type="H" statut="suivante" age="A" stat_amour=''>BÉATRIX</role>, Suivante de Climène.</castItem>
+		<castItem><role id="UN GASCON" sex="1" type="H" statut="gascon" age="A" stat_amour=''>UN GASCON</role>.</castItem>
+		<castItem><role id="MARTIN" sex="1" type="H" statut="bourgeois" age="A" stat_amour=''>MARTIN</role>.</castItem>
+		<castItem><role id="CHAMPAGNE" sex="1" type="H" statut="valet" age="A" stat_amour=''>CHAMPAGNE</role>.</castItem>
+		<castItem><role id="LAQUAIS DE CLIMÈNE" sex="1" type="H" statut="laquais" age="A" stat_amour=''>LAQUAIS DE CLIMÈNE</role>.</castItem>
+	</castList>
+	<set location="Paris" country="France" periode="XVIIème" gps="">La scène est à Paris dans une salle chez Climène.</set>
+</front>
+<body>
+<div1 type="acte" n="1"><head>ACTE PREMIER</head>
+<div2 type="scene" n="1"><head>SCÈNE PREMIÈRE. Climène, Béatrix.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1">Quoi vous épouseriez ce cousin ? ce magot [, A]</l>
+	<l id="2">Supplanterait Léandre et vous ne diriez mot ?</l>
+	<l id="3">Ce pied-plat qui se plaint habits, souliers et chausse,</l>
+	<l id="4">En un mot ce bourru gentilhomme de Beauce,</l>
+	<l id="5">Parce qu'il a du bien croit ce coeur destiné,  </l>
+	<l id="6">Au Seigneur campagnard d'un hameau ruiné ?</l>
+	<l id="7">Qu'à le suivre en Province une fille s'engage ?</l>
+	<l id="8">Ma foi c'est pour son nez ; qu'il aille en son village,</l>
+	<l id="9">Compter ses poulets_d_inde et qu'il nous laisse en paix.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="10">Ma mère dans son bien a trouvé tant d'attraits, </l>
+	<l id="11">Qu'elle veut de mon coeur forcer la répugnance,</l>
+	<l id="12">Et lui pour m'épouser n'attend qu'une dispense,</l>
+	<l id="13" syll="6" part="i">Étant logé chez-nous...</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="13" syll="6" part="f">Il est vrai qu'il est bon,</l>
+	<l id="14">Il est ici venu débarquer sans façon,</l>
+	<l id="15">Et depuis empaumant notre mère éternelle, </l>
+	<l id="16">Il fait dans la maison le maître bien plus qu'elle ;</l>
+	<l id="17">Car souvent pour un rien, il nous menace tous,</l>
+	<l id="18">Ou de mettre dehors ou de donner cent coups,</l>
+	<l id="19">Lors que je me remets son burlesque visage,</l>
+	<l id="20">Sa monture, son train, et tout son équipage, </l>
+	<l id="21">Et l'air dont ce mâtin vous vint sauter au cou,</l>
+	<l id="22">Je ne puis m'empêcher d'en rire tout mon sou.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="23" syll="6" part="i">Il s'est fait habiller.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="23" syll="6" part="f">Oui, mais ce lunatique</l>
+	<l id="24">Avec son habit neuf sent sa médaille antique,</l>
+	<l id="25">Son tailleur avec lui pensa perdre l'Esprit </l>
+	<l id="26">Quand il le fit venir, et touchant cet habit,</l>
+	<l id="27">Ce bourru méprisant ses avis et les nôtres,</l>
+	<l id="28">N'a pas voulu qu'en rien il fut semblable aux autres,</l>
+	<l id="29">Il dit que ses aïeuls étaient ainsi vêtus,</l>
+	<l id="30">Et qu'il veut imiter leur mode et leurs vertus, </l>
+	<l id="31">À propos dites-moi, Madame je vous prie.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="32" syll="1" part="i">Quoi ? </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="32" syll="11" part="f">Quand prétendez-vous tirer la loterie ?</l>
+	<l id="33" syll="3" part="i">Vous disiez...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="33" syll="3" part="m">Pas si tôt.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="33" syll="3" part="m">Et pourquoi ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="33" syll="3" part="f">Pour raison.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="34">J'ai de voir mes billets grande démangeaison,</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="35">Je le crois, mais apprends pour te voir satisfaite, </l>
+	<l id="36">Pourquoi je la diffère, et pourquoi je l'ai faite,</l>
+	<l id="37">Depuis que pour mes maux ce cousin est chez-nous,</l>
+	<l id="38">Je n'osais voir personne, et sous ce nom d'époux,</l>
+	<l id="39">Il m'obsédait partout, et pour voir compagnie,</l>
+	<l id="40">J'ai comme tu le vois fait une loterie. </l>
+	<l id="41">Tâche à trouver Léandre, anime son espoir,</l>
+	<l id="42">Sous prétexte d'y mettre il peut me venir voir,</l>
+	<l id="43">Qu'il mette un jour pour lui, le lendemain pour d'autres,</l>
+	<l id="44">Et les soins de l'amour seconderont les nôtres.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="45">Il est vrai qu'à l'aspect du cousin, vos amis, </l>
+	<l id="46">Ont en fort peu de temps déserté le logis,</l>
+	<l id="47">Car vous aviez toujours fort bonne compagnie,</l>
+	<l id="48">Cela vous tient au coeur, mais depuis leur sortie,</l>
+	<l id="49">N'avez-vous rien appris du pauvre chevalier ?</l>
+<note type="L">Maltôtier : home qui fait la maltôte. C'est à dire qui perçcoit les impôts. [L]</note>
+	<l id="50">D'Alchante ? De Damon ? Car pour le maltôtier, </l>
+	<l id="51" syll="3" part="i">Il est mort.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="51" syll="9" part="f">Je souffrais ces gens par bienséance, </l>
+	<l id="52">Et de Léandre seul je regrette l'absence.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="53">Si vous la regrettez, j'y perds beaucoup aussi,</l>
+	<l id="54">Le Basque son valet n'ose venir ici,</l>
+	<l id="55">Je l'aimais, et je sais qu'il m'aime avec tendresse. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="56">Dis lui si tu le vois qu'avec un peu d'adresse...</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="57">J'y suis intéressée et dirai ce qu'il faut.</l>
+</sp>
+</div2>
+<div2 type="scene" n="2"><head>SCÈNE II. Climène, Béatrix, Le Gascon.</head>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="58">Hola, quelqu'un, laquais faut il monter en haut ?</l>
+	<l id="59" syll="6" part="i">Personne ne répond.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="59" syll="6" part="f">J'entends quelqu'un qui crie.</l>
+	<l id="60" syll="6" part="i">Que vous plaît-il, Monsieur ? </l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="60" syll="6" part="f">Et dont la loterie,</l>
+	<l id="61" syll="6" part="i">Je porte ici d'argent.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="61" syll="6" part="f">Pour combien de billets.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="62">Pour douze, mais ou sont vos gens ou vos valets,</l>
+	<l id="63">Qui donne ces billets ? Serait-ce quelque femme ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="64">Non, c'est le précepteur du frère de Madame.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="65" syll="4" part="i">Il s'appelle ?  </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="65" syll="2" part="m">Martin.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="65" syll="3" part="m">Habille ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="65" syll="3" part="f">Pas tant sot.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="66">Je voudrais qu'il m'apprit à gagner un gros lot,</l>
+	<l id="67">Je m'en suis déjà fait pour cinquante pistoles,</l>
+	<l id="68">Dieu me damne, et je dis ceci sans hyperboles,</l>
+	<l id="69">J'avais trente billets chez Madame_du_Bois,</l>
+	<l id="70">Chez Monsieur_du_Buisson, j'en avais vingt et trois </l>
+	<l id="71">J'en avais douze, chez Madame_la_Fontaine,</l>
+	<l id="72">Chez Monsieur_de_la_Vigne encor autre douzaine :</l>
+	<l id="73">J'ai pris tous billets blancs ; il faut voir jusqu'au bout.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="74" syll="10" part="i">Vous êtes malheureux en loterie.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="74" syll="2" part="f">En tout,</l>
+	<l id="75">Si pour m'indemniser j'étais heureux en belles, </l>
+	<l id="76" syll="6" part="i">Je m'en consolerais.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="76" syll="6" part="f">Vous sont-elles cruelles ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="77">Il ne tiendra qu'à vous de m'apprendre que non,</l>
+	<l id="78">Vous riez. Vous voyez que je suis sans façon,</l>
+	<l id="79" syll="9" part="i">Tous nous autres Gascons sommes francs.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="79" syll="3" part="f">Je l'avoue.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="80">Loin de nous en blâmer, un chacun nous en loue, </l>
+	<l id="81" syll="6" part="i">Vos lots seront-ils gros ?</l>
+</sp>
+</div2>
+<div2 type="scene" n="3"><head>SCÈNE III. Le Gascon, Le Beauceron, Climène, Béatrix.</head>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="81" syll="6" part="f">Quel est cet éveiller ? </l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="82" syll="6" part="i">Votre fonds est-il grand ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="82" syll="6" part="f">Le drôle est familier.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="83">Oui, jusques à présent le fonds en est passable,</l>
+	<l id="84">Beaucoup de gens ont mis, et la somme est notable :</l>
+	<l id="85">Mais comme à la tirer on n'est pas encor prêt, </l>
+	<l id="86">Il peut avec le temps être plus grand qu'il n'est,</l>
+	<l id="87" syll="6" part="i">Pour la fidélité...</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="87" syll="6" part="f">Je connais bien Madame,</l>
+	<l id="88">Je suis votre voisin, et j'y mettrais mon âme,</l>
+	<l id="89">Si son coeur me pouvait venir pour un gros lot.</l>
+</sp>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="90">Ils jaseront toujours si je ne leur dis mot. </l>
+</sp>
+<sp stage="toward" who="BÉATRIX"><speaker>BÉATRIX, à Climène.</speaker>
+<note type="L">Aubade :  Concert donné en plein air, le plus souvent vers l'aube du jour, à la porte ou sous les fenêtres de la personne à qui on veut faire honneur. [L]</note>
+	<l id="91">Voici votre cousin et vous aurez aubade.</l>
+</sp>
+<sp stage="kiss" who="LE GASCON"><speaker>LE GASCON, l'embrassant.</speaker>
+	<l id="92" syll="3" part="i">Ah ! Monsieur.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="92" syll="9" part="f">Et morbleu d'où vient donc l'embrassade ?</l>
+	<l id="93">La peste vous étouffe avec votre jargon.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="94" syll="6" part="i">Monsieur_de_Coutreville... </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="94" syll="6" part="f">Il est vrai c'est mon nom.</l>
+</sp>
+<sp stage="kiss" who="LE GASCON"><speaker>LE GASCON, l'embrassant.</speaker>
+	<l id="95" syll="9" part="i">Vous ne connaissez plus vos amis. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="95" syll="3" part="f">Et de grâce.</l>
+	<l id="96">Laissez-moi prendre haleine, et vous revoir en face,</l>
+	<l id="97">Voulez-vous m'étouffer, enfin je vous connais ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="98" syll="3" part="i">Sans doute.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="98" syll="4" part="m">Et depuis quand ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="98" syll="6" part="f">Depuis plus de dix_mois.</l>
+	<l id="99" syll="9" part="i">Vous êtes Beauceron volontiers,</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="99" syll="3" part="f">Je le pense,</l>
+	<l id="100">C'est un galant qui cherche à faire connaissance. </l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="101">J'étais, et vous m'allez connaître assurément,</l>
+	<l id="102">Capitaine, et Major, dans certain régiment,</l>
+	<l id="103">Qui passa l'an dernier dedans votre village.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="104" syll="6" part="i">Ah ! Oui, les grands fripons !</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="104" syll="6" part="f">On fit quelque ravage,</l>
+	<l id="105">J'en demeure d'accord, mais je fus des premiers... </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="106">Vous êtes donc Monsieur de ces aventuriers ?</l>
+	<l id="107">De ces âmes de feu ? De poudre ? Et de salpêtre ?</l>
+	<l id="108">De ces gens avec qui chez soi l'on n'est point maître ?</l>
+	<l id="109">Qui ne suivez en tout que votre passion ?</l>
+	<l id="110">Et qui voulez par tout être à discrétion ? </l>
+	<l id="111">Dont l'esprit emporté, comme votre regarde, </l>
+	<l id="112">Du noble campagnard la femme campagnarde ?</l>
+	<l id="113">Qui vous apprivoisant des la seconde fois,</l>
+	<l id="114">Mettez effrontément un honneur aux_abois ?</l>
+	<l id="115">N'employez tous vos soins qu'à gâter un ménage, </l>
+	<l id="116">Et n'êtes point content que le mari n'enrage ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="117" syll="6" part="i">Épargnez vos amis.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="117" syll="6" part="f">Apprenez que je suis,</l>
+	<l id="118">Ennemi capital de semblables amis ;</l>
+	<l id="119">Mais enfin dites-nous quel motif vous amène ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="120">Je viens pour des billets, et rencontrant Climène, </l>
+	<l id="121" syll="6" part="i">J'ai pris occasion...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="121" syll="6" part="f">C'est donc assez jaser,</l>
+	<l id="122">Qui vient pour des billets ne vient pas pour causer,</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="123">Morbleu j'aime le sexe, et ma joie est extrême,</l>
+	<l id="124" syll="4" part="i">Quand je trouve...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="124" syll="2" part="m">Tout doux.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="124" syll="2" part="m">Sachez...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="124" syll="6" part="f">Sachez vous-même,</l>
+	<l id="125">Si vous ne le savez, que vous voyez en nous, </l>
+	<l id="126">Le cousin de Climène, et son futur époux ;</l>
+	<l id="127">Que je me dois dans peu marier avec elle,</l>
+	<l id="128">Et me voir gouverneur de cette citadelle ;</l>
+	<l id="129">Que je veux pour briser toute autre liaison,</l>
+	<l id="130">Y mettre mon honneur bientôt en garnison. </l>
+	<l id="131">Qu'étant noble, et Seigneur d'une assez belle terre,</l>
+	<l id="132">Mon logement doit être exempt de gens [de] guerre,</l>
+	<l id="133">Et qu'enfin je prétends en cette qualité,</l>
+	<l id="134">Que je puis faire nargue à la majorité.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="135" syll="6" part="i">Suffit je vous entends. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="135" syll="6" part="f">C'est ce que je demande,</l>
+	<l id="136" syll="6" part="i">Cherchez fortune ailleurs.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="136" syll="6" part="f">La faute n'est pas grande,</l>
+	<l id="137">Je le veux, c'est assez m'en dire sur le point ;</l>
+	<l id="138">Mais ce Monsieur_Martin, il est là-haut non_point ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="139" syll="3" part="i">Je le crois.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="139" syll="6" part="f">Prés de lui je m'en vais donc me rendre.</l>
+</sp>
+<sp stage="toward" who="LE BEAUCERON"><speaker>LE BEAUCERON, à Béatrix.</speaker>
+	<l id="140">Et par l'autre escalier qu'on le fasse descendre. </l>
+</sp>
+</div2>
+<div2 type="scene" n="4"><head>SCÈNE IV. Le Beauceron, Climène.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="141">Enfin vous voulez donc en tous lieux et toujours,</l>
+	<l id="142">De votre humeur galante entretenir le cours ?</l>
+	<l id="143">Voir toujours près de vous quelque face choquante,</l>
+	<l id="144">Pour moi futur époux de femme trop galante ?</l>
+	<l id="145">Et que je trouve ici toujours malgré ce rang, </l>
+	<l id="146">Quelque nouveau transi qui m'échauffe le sang ?</l>
+	<l id="147">Quelque diseur de rien, de qui l'âme coquette, </l>
+	<l id="148">Sache à brûle pourpoint tirer une fleurette ?</l>
+	<l id="149">Qui vous serre les mains, et qui pour mes péchés,</l>
+	<l id="150">Vous parle incessamment à quatre doigts du nez ? </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="151">Comme je suis chez moi, je crois par bienséance,</l>
+	<l id="152">Ne pouvoir me parer de quelque complaisance,</l>
+	<l id="153">Et principalement, lors que je vois des gens,</l>
+	<l id="154" syll="9" part="i">De qui la mine, et l'air, exigent...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="154" syll="3" part="f">Je prétends,</l>
+	<l id="155">Qu'on peut payer ces gens malgré la bienséance, </l>
+	<l id="156">D'un adieu bien succinct et d'une révérence.</l>
+	<l id="157">Mais je vois ce que c'est la belle, vous aimez</l>
+	<l id="158">Ces messieurs à fracas, ces galants parfumez ;</l>
+	<l id="159">Votre mondain esprit, aime avoir de ces hôtes,</l>
+	<l id="160">Dont les bras chamarrez vous chamarrent les côtes, </l>
+	<l id="161">Et l'on est bien venu lorsque l'on est paré,</l>
+<note type="L">Point Vénitien : ou point de Venise. Point à l'aiguille toujours sur un réseau qui fait le fond, dentelle ayant de la ressemblance avec le point d'Alençon, mais dont le travail est d'un fini bien inférieur. [L]</note>
+	<l id="162">D'un point_vénitien ou manufacturé,</l>
+	<l id="163">Moi qui ne suis pas fait sur de pareils modèles...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="164" syll="3" part="i">Mais enfin...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="164" syll="6" part="f">Mais enfin je sais de vos nouvelles.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="165">La loterie attire ici beaucoup de gens, </l>
+	<l id="166">Et la porte doit être ouverte à_tout_venant,</l>
+	<l id="167">Et vous voyez s'il est aisé qu'on s'en défende.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="168">Il est vrai que jamais rage ne fut plus grande,</l>
+	<l id="169">Oui, je crois qu'en effet le monde devient fou,</l>
+	<l id="170">On se bat pour donner jusques au dernier sou ; </l>
+	<l id="171">Je vois des gens très court d'argent, et de ressource,</l>
+	<l id="172">Qui viennent en fureur prostituer leur bourse,</l>
+	<l id="173">Et s'empressent si fort, qu'ils semblent en effet, </l>
+	<l id="174">Apporter à serrer un larcin qu'ils ont fait.</l>
+	<l id="175">J'en sais qui ne sauraient outre toutes ces peines, </l>
+	<l id="176">Payer un numéro sans jeûner trois semaines,</l>
+	<l id="177">Qui depuis le matin dînant d'un peu d'espoir,</l>
+	<l id="178">Leur argent à la main, attendant jusqu'au soir :</l>
+	<l id="179">Pour pouvoir emporter, sans se lasser d'attendre,</l>
+	<l id="180">Un morceau de papier griffonné, qu'ils vont prendre, </l>
+	<l id="181">Chez des gens plus fins qu'eux qu'ils croient assez sots,</l>
+	<l id="182">Pour les gratifier bonnement des gros lots,</l>
+	<l id="183">A-t-on jamais parlé d'une telle folie ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="184">Vous avez cependant imité leur manie :</l>
+	<l id="185" syll="10" part="i">Et pris quatre billets chez Oronte. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="185" syll="2" part="f">D'accord,</l>
+	<l id="186">Mais celle-là n'a point aux autres de rapport ;</l>
+	<l id="187">Et je m'en sais bon gré, bien-loin que je m'en blâme,</l>
+	<l id="188">L'intérêt ne saurait toucher cette grande âme ;</l>
+	<l id="189">C'est pour un coeur si noble un sentiment trop bas,</l>
+	<l id="190">Tout s'y fera dans l'ordre et je n'en doute pas. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="191" syll="6" part="i">On peut ailleurs aussi...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="191" syll="6" part="f">Votre erreur est extrême.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="192">C'est votre sentiment, pour mettre ailleurs de même ;</l>
+	<l id="193" syll="6" part="i">Le peuple a ses raisons.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="193" syll="6" part="f">Le peuple a ses raisons ?</l>
+	<l id="194">Et morbleu que fait-on des petites_maisons.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="195">C'est un lieu trop petit pour tous les fous de France. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="196">Ah ! Si sur le public j'avais quelque puissance, </l>
+	<l id="197">Qui m'en fit ménager le bien, ou l'intérêt,</l>
+	<l id="198">Le peuple deviendrait plus ménager qu'il n'est,</l>
+	<l id="199" syll="3" part="i">Ou du moins...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="199" syll="9" part="f">Que ferait votre humeur prévoyante,</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="200">Moi ? Je mettrais l'argent de tous ces fous en rente ; </l>
+	<l id="201">Et je ferais donner au père, ou bien au fils,</l>
+	<l id="202">De vingt_ans, en vingt_ans, autant qu'ils auraient mis.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="203" syll="6" part="i">Cela serait fort beau.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="203" syll="6" part="f">Mais dites-moi de grâce.</l>
+	<l id="204">Cet embarras est grand, n'en êtes-vous point lasse ?</l>
+	<l id="205">À chaque instant du jour un laquais effaré, </l>
+	<l id="206">Monte le nez cassé, son habit déchiré :</l>
+	<l id="207">Un autre sans chapeau, peigné de bonne sorte,</l>
+	<l id="208">Nous vient dire en pleurant qu'on a forcé sa porte,</l>
+	<l id="209">Les gens qui l'ont forcée entrent comme des fous,</l>
+	<l id="210">Et l'on dirait enfin à les voir courir tous, </l>
+	<l id="211">Et faire chaque jour pareille violence,</l>
+	<l id="212">Qu'ils auraient aux talons tous les Prévôts_de_France.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="213">Mais j'y suis engagée, il faut voir jusqu'au bout,</l>
+	<l id="214">Laisser passer la foule, et se résoudre à tout,</l>
+	<l id="215">Pourrais-je l'empêcher enfin, quoique je fisse ? </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="216" syll="3" part="i">Le Beau doute.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="216" syll="3" part="m">Et comment ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="216" syll="6" part="f">Il faut avoir un Suisse,</l>
+<note type="L">Hardaut : garçon [Huguet]</note>
+	<l id="217">Mettre en tête à ces gens un hardaut sans pitié,</l>
+	<l id="218">Qui dessus leur argent soit le premier payé.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="219">C'est un autre embarras, il serait nécessaire...</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="220">Madame, j'en sais un qui sera votre affaire. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="221" syll="3" part="i">Où le prendre ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="221" syll="9" part="f">Il demeure à vingt_pas du logis,</l>
+	<l id="222">Il est nouvellement venu de son pays ;</l>
+	<l id="223">On n'entend presque rien de tout ce qu'il veut dire,</l>
+	<l id="224">Il est si plaisamment vêtu qu'il en fait rire,</l>
+	<l id="225">Madame, il est mutin, parle fort son jargon, </l>
+	<l id="226">Et n'entend à le voir ni rime ni raison,</l>
+	<l id="227">Il frappe comme un sourd, ne cherche qu'à se battre,</l>
+	<l id="228">Il est fort comme deux, et méchant comme quatre,</l>
+	<l id="229">Avec sa mine froide il a le sang fort chaud.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="230">Bon, voilà justement le Suisse qu'il nous faut. </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="231" syll="6" part="i">Je vous le ferai voir.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="231" syll="6" part="f">Au plutôt, sa présence...</l>
+	<l id="232">À propos le Gascon n'est pas sorti je pense.</l>
+	<l id="233">Il cherche à s'introduire ou j'en ai mal jugé ;</l>
+	<l id="234">Je vais s'il ne l'est pas lui donner son congé.</l>
+</sp>
+</div2>
+<div2 type="scene" n="5"><head>SCÈNE V. Climène, Béatrix.</head>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="235">De quoi t'es tu mêlée ? Est-ce pour mon supplice,  </l>
+	<l id="236">Que tu veux t'ingérer de nous donner un Suisse ?</l>
+	<l id="237">Je ne puis voir Léandre, et n'est ce pas assez ?...</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="238">Je me sers, et vous sers plus que vous ne pensez.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="239">Comment ? S'il est ainsi, fais-le moi donc connaître.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="240">Si j'en veux au valet vous en voulez au maître, </l>
+	<l id="241" syll="4" part="i">N'est-il pas vrai ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="241" syll="2" part="m">D'accord.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="241" syll="6" part="f">Et le Basque est celui,</l>
+	<l id="242">Que je prétends pour Suisse introduire aujourd'hui.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="243">As-tu perdu l'esprit ? Le grossier artifice,</l>
+	<l id="244">Crois-tu qu'il puisse prendre un Basque pour un Suisse ?</l>
+	<l id="245" syll="6" part="i">En le faisant parler... </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="245" syll="6" part="f">Il contrefait si bien</l>
+	<l id="246">Le Suisse, que jamais on n'y connaîtra rien,</l>
+	<l id="247">Vous jugerez bientôt de ce que j'en puis dire,</l>
+	<l id="248">Ce folâtre céans m'en a cent_fois fait rire,</l>
+	<l id="249">Personne ne l'a vu qui ne s'y soit trompé,</l>
+	<l id="250">Et je ne doute pas qu'il n'y soit attrapé. </l>
+	<l id="251">Je m'en suis avisée à propos, et Léandre, </l>
+	<l id="252">Sans cela prés de vous eut eu peine à se rendre,</l>
+	<l id="253">Si le Cousin eut pris sans nous en avertir,</l>
+	<l id="254">Un Suisse, il eut fallu se résoudre à pâtir.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="255">Pour avoir le valet tâche à trouver le maître, </l>
+	<l id="256" syll="4" part="i">Tu lui diras.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="256" syll="8" part="f">J'y cours, mais je le vois paraître.</l>
+</sp>
+</div2>
+<div2 type="scene" n="6"><head>SCÈNE VI. Léandre, Climène, Béatrix.</head>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="257">Je trouve en mon malheur quelque chose de doux,</l>
+	<l id="258">Puis qu'il permet encor que j'approche de vous,</l>
+	<l id="259">Ce moyen de vous voir que le hasard m'envoie,</l>
+	<l id="260">Suspend mon désespoir et fait place à ma joie, </l>
+	<l id="261">Mais qu'elle est imparfaite, et qu'un coeur alarmé,</l>
+	<l id="262">Sent de maux quand il perd ce qu'il a tant aimé.</l>
+	<l id="263">L'époux qu'on vous destine a peu de quoi vous plaire,</l>
+	<l id="264">Madame, pourrez vous l'épouser et vous taire ?</l>
+	<l id="265">Et sans faire éclater lui donnant votre foi, </l>
+	<l id="266">Quelque reste des feux que vous sentiez pour moi.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="267">On veut que je l'épouse, et cet ordre me tue,</l>
+	<l id="268">Mais la dispense enfin n'est pas encor venue ;</l>
+	<l id="269">L'amour jusqu'à ce temps pourra faire pour nous...</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="270">Mais s'il faut qu'elle vienne il sera votre époux. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="271">Ne vous alarmez point, quoi que sa flamme éclate, </l>
+	<l id="272">Et souffrez jusques là qu'un peu d'espoir nous flatte</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="273">De quel espoir hélas ! Flatter ma passion ?</l>
+</sp>
+<sp stage="push" who="BÉATRIX"><speaker>BÉATRIX, les séparant.</speaker>
+	<l id="274">Que de discours, voici dont il est question,</l>
+	<l id="275">Pour empêcher qu'ici la foule ne se glisse, </l>
+	<l id="276">Le cousin Beauceron, veut que l'on prenne un Suisse,</l>
+	<l id="277">Vous savez que le Basque est un original,</l>
+	<l id="278" syll="6" part="i">Qui le contrefait bien.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="278" syll="6" part="f">Il ne le fait pas mal,</l>
+	<l id="279">Même de ce jargon s'est fait une habitude,</l>
+	<l id="280">Le drôle a de l'esprit, et même un peu d'étude, </l>
+	<l id="281">Il est plaisant, pourvu qu'il ne s'enivre point,</l>
+	<l id="282" syll="4" part="i">Tout irai bien.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="282" syll="8" part="f">J'aurai soin de lui sur ce point ;</l>
+	<l id="283">Trouvez-lui quelque habit de Suisse, et pour l'instruire,</l>
+	<l id="284">Qu'il me vienne trouver je le dois introduire.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="285" syll="1" part="i">Mais... </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="285" syll="11" part="f">Ne demandez point ni comment, ni pourquoi,</l>
+	<l id="286">Dépêchez, et de tout reposez-vous sur moi.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="287">Je t'entends, et je vois combien il nous importe,</l>
+	<l id="288">De rendre mon valet le maître de la porte ;</l>
+	<l id="289">Je vais y donner ordre, et cet espoir m'est doux :</l>
+	<l id="290">Mais puis-je me flatter en m'éloignant de vous ? </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="291">Allez, et soyez sûr que malgré l'avantage</l>
+	<l id="292">Qu'on veut me faire voir dedans ce mariage,</l>
+	<l id="293">Si l'amour, et le sort, secondent mes désirs, </l>
+	<l id="294">De l'espoir d'être à vous je fais tous mes plaisirs ;</l>
+	<l id="295">Et que rien ne saurait ébranler ma constance. </l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="296">Que cet espoir m'est doux et que cette assurance,</l>
+	<l id="297">Malgré ce que je crains rend mes désirs contents.</l>
+</sp>
+</div2>
+<div2 type="scene" n="7"><head>SCÈNE VII. Le Beauceron, Climène, Léandre, Béatrix.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="298">Le Gascon est dehors, voici l'autre dedans,</l>
+	<l id="299">Ils parlent d'action, peste quelle novice !</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="300" syll="6" part="i">Mon coeur vous en répond. </l>
+</sp>
+<sp stage="listen" who="LE BEAUCERON"><speaker>LE BEAUCERON, les écoutant.</speaker>
+	<l id="300" syll="6" part="f">Ah nous aurons un Suisse,</l>
+	<l id="301">Le dussai-je payer à mes dépens, je veux...</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="302">Que ne vous dois-je point de souffrir que mes feux...</l>
+</sp>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="303">Puis qu'à remercier son ardeur est si prompte ;</l>
+	<l id="304">On peut s'imaginer que le drôle a son compte.</l>
+</sp>
+<sp stage="low/toward" who="BÉATRIX"><speaker>BÉATRIX, bas à Climène.</speaker>
+	<l id="305" syll="6" part="i">Voici votre cousin. </l>
+</sp>
+<sp stage="toward" who="CLIMÈNE"><speaker>CLIMÈNE, à Léandre.</speaker>
+	<l id="305" syll="6" part="f">Ne vous alarmez point.</l>
+	<l id="306">Secondez seulement ma feinte sur ce point.</l>
+	<l id="307">Tous nos billets sont blancs, vous le voyez Léandre ;</l>
+	<l id="308">Mais enfin ce malheur ne nous doit pas surprendre,</l>
+	<l id="309">Il faut que quelqu'un perde, et le sort, aux dépens : </l>
+	<l id="310">De mille malheureux, fait si peu de contents ; </l>
+	<l id="311">Que loin de s'en fâcher il faut que l'on en rie.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="312">Elle deviendra folle avec sa loterie.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="313" syll="6" part="i">Ils sont blancs comme neige.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="313" syll="6" part="f">Il m'eût été bien doux,</l>
+	<l id="314">De pouvoir partager un lot avecque vous,</l>
+	<l id="315">Vous deviez avec vous associer quelqu'autre, </l>
+	<l id="316">Je crains que mon malheur n'ait fait naître le vôtre,</l>
+	<l id="317">Jamais l'événement ne répond à mes voeux.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="318">Peut être une autre fois nous serons plus heureux,</l>
+	<l id="319" syll="6" part="i">Je le souhaite au moins.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="319" syll="6" part="f">Madame, je l'espère,</l>
+	<l id="320" syll="6" part="i">Et prends congé de vous. </l>
+</sp>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="320" syll="6" part="f">La peste quel compère.</l>
+</sp>
+</div2>
+<div2 type="scene" n="8"><head>SCÈNE VIII. Le Beauceron, Climène.</head>
+<sp stage="closer" who="LE BEAUCERON"><speaker>LE BEAUCERON, s'approchant de Climène.</speaker>
+	<l id="321">Et deux cousine, et deux, parlons de bonne foi,</l>
+	<l id="322">Il vous remerciait, peut-on savoir de quoi ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="323" syll="2" part="i">De rien.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="323" syll="10" part="f">Mais chacun sait par son expérience, </l>
+	<l id="324">Que qui ne reçoit rien ne donne point quittance.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="325">Nous avions dix billets ensemble chez Damis, </l>
+	<l id="326">Léandre s'y trouvant ce matin, les a pris,</l>
+	<l id="327">Il m'apportait ma boîte, et nous l'avons ouverte</l>
+	<l id="328">Et nous nous consolions tous deux de notre perte ;</l>
+	<l id="329">Quoi que dans mes billets il n'eût que peu de part.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="330" syll="6" part="i">Combien avait-il mis ? </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="330" syll="6" part="f">Il n'était que d'un quart.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="331">Le détour est adroit, ah ma chère cousine !</l>
+	<l id="332">D'un fléau de mari vous avez bien la mine,</l>
+	<l id="333">Dites que ce galant avait pour mon malheur ;</l>
+	<l id="334">Un quart dans votre boite, et trois dans votre coeur ;</l>
+	<l id="335">Et que ce dernier quart que je ne puis surprendre, </l>
+	<l id="336">Venait capituler à dessein de se rendre.</l>
+	<l id="337">Car enfin, je l'ai vu, prêt à s'extasier,</l>
+	<l id="338">S'applaudir en secret, et vous remercier.</l>
+	<l id="339">J'ai vu que vos regards avec sa bonne étoile,</l>
+	<l id="340">Poussaient vers le blondin votre coeur à plein voile, </l>
+	<l id="341">Que ses yeux, ne pouvant se lasser de vous voir,</l>
+	<l id="342">Marquaient d'un air mourant leur joie et leur espoir ;</l>
+	<l id="343">Et que sa bouche enfin entre chaque parole,</l>
+	<l id="344">Du vent de ses soupirs encensait votre idole.</l>
+	<l id="345" syll="3" part="i">Je l'ai vu... </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="345" syll="9" part="f">Quoi, toujours quelque soupçon nouveau ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="346">Ah ! Cousine mamie il faut changer de peau,</l>
+	<l id="347">Peut être espérez-vous si le Ciel ne m'exauce, </l>
+	<l id="348">Sachant que les forêts sont rares dans la Beauce ;</l>
+	<l id="349">Pourvoir à nos besoins pour une bonne fois,</l>
+	<l id="350">Et me faire à Paris provision de bois ; </l>
+	<l id="351" syll="3" part="i">Mais enfin...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="351" syll="9" part="f">Ce courroux est assez légitime,</l>
+	<l id="352">Si vous n'avez pour moi qu'une si faible estime.</l>
+</sp>
+<sp stage="noise" who="LE BEAUCERON"><speaker>LE BEAUCERON. entend du bruit.</speaker>
+	<l id="353" syll="3" part="i">Qu'entends-je ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="353" syll="3" part="m">Vous devez...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="353" syll="6" part="f">Rentrez, j'entends du bruit.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="354" syll="6" part="i">Je prétends...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="354" syll="9" part="f">Et morbleu faites ce qu'on vous dit.</l>
+</sp>
+</div2>
+<div2 type="scene" n="9"><head>SCÈNE IX. Champagne, Le Beauceron.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="355">Où cours-tu ? Que fais-tu ? Quel courroux te transporte, </l>
+</sp>
+<sp stage="close" who="CHAMPAGNE"><speaker>CHAMPAGNE. fermant la porte de la salle sur lui.</speaker>
+	<l id="356">Monsieur, on vient là bas de forcer notre porte,</l>
+	<l id="357">Avec leur loterie ils ont le diable au corps.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="358" syll="6" part="i">Maudit soit l'embarras.</l>
+</sp>
+<sp who="CHAMPAGNE"><speaker>CHAMPAGNE.</speaker>
+	<l id="358" syll="6" part="f">J'ai fait tous mes efforts,</l>
+	<l id="359">Avecque le cocher et la presse est si grande...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="360">Avant que jusqu'à nous cette foule s'étende, </l>
+	<l id="361">Prends avec toi la Brie et courez promptement,</l>
+	<l id="362">Prés de Climène, elle est dans son appartement,</l>
+	<l id="363">Défendez-en l'entrée, et que pas un n'en sorte,</l>
+	<l id="364">Et tâchez d'empêcher qu'on ne force sa porte.</l>
+	<l id="365" syll="4" part="i">Ô Béatrix ! </l>
+</sp>
+</div2>
+<div2 type="scene" n="10"><head>SCÈNE DERNIÈRE. Le Beauceron, Béatrix.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="365" syll="2" part="m">Monsieur.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="365" syll="6" part="f">Va chercher de [ce] pas,</l>
+	<l id="366" syll="6" part="i">Le Suisse que tu dis.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="366" syll="2" part="m">J'y vais.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="366" syll="4" part="f">Quel embarras !</l>
+	<l id="367">Le peuple, et les galants, tour à tour font ma peine,</l>
+	<l id="368">Ah ! je ne prétends plus quitter d'un pas Climène,</l>
+	<l id="369">Rentrons, le bruit augmente, et le peuple est mutin ;</l>
+	<l id="370">Afin de l'apaiser envoyons lui Martin. </l>
+</sp>
+</div2>
+</div1>
+<div1 type="acte" n="2"><head>ACTE II</head>
+<div2 type="scene" n="1"><head>SCÈNE PREMIÈRE. Béatrix, Le Basque, vêtu en Suisse.</head>
+<sp stage="watch" who="LE BASQUE"><speaker>LE BASQUE, pendant que Béatrix regarde s'il n'y a personne.</speaker>
+	<l id="371">Lestre dans sty lochis que sty Monser dimeure ? </l>
+	<l id="372">Qu'il dir que je viendre moi ly servir tout à stheure !</l>
+</sp>
+<sp stage="watch" who="BÉATRIX"><speaker>BÉATRIX, ayant regardé partout.</speaker>
+	<l id="373">Trêve de gravité personne ne nous voit.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="374" syll="6" part="i">As-tu bien regardé ? </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="374" syll="5" part="m">Oui, nous sommes seuls.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="374" syll="1" part="f">Soit</l>
+	<l id="375" syll="6" part="i">Ma chère Béatrix ! </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="375" syll="6" part="f">Ah laissons la sornette,</l>
+	<l id="376" syll="6" part="i">Suisse fait à la hâte.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="376" syll="6" part="f">Ah ! Charmante soubrette,</l>
+	<l id="377">Si tu voulais ; pour toi je souffre nuit et jour,</l>
+	<l id="378">Tes yeux m'ont fait pour toi galérien d'amour,</l>
+	<l id="379">Je ne suis même ici Suisse que pour te plaire,</l>
+	<l id="380">Ah ! Si je puis un jour ramer dans ta galère, </l>
+	<l id="381" syll="6" part="i">Ne m'aimerais tu plus !</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="381" syll="6" part="f">Ne sais-tu pas que si.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="382">Puisque tu m'aimes donc, et que je t'aime aussi,</l>
+	<l id="383" syll="6" part="i">Pourquoi tant de façons ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="383" syll="6" part="f">Il n'est pas temps de rire,</l>
+	<l id="384">Tu vois ce qu'il faut faire et sais ce qu'il faut dire,</l>
+	<l id="385">Songe à jouer ici ton rôle comme il faut, </l>
+	<l id="386">Je vais au Beauceron te conduire là-haut,</l>
+	<l id="387" syll="6" part="i">Il vient, prépare toi.</l>
+</sp>
+</div2>
+<div2 type="scene" n="2"><head>SCÈNE II. Le Beauceron, Le Basque, Béatrix.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="387" syll="6" part="f">Monsieur, voilà le Suisse. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="388">Monser chil viendre ici ly rendre moi serfice,</l>
+	<l id="389">Si vous ly prendre moi je ly servir fort bien,</l>
+	<l id="390">Si vous nestry content moi ly dimandi rien. </l>
+</sp>
+<sp stage="watch" who="LE BEAUCERON"><speaker>LE BEAUCERON, après l'avoir regardé.</speaker>
+	<l id="391">On ne peut mieux parler ; tu n'as rien fait qui vaille.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="392" syll="6" part="i">Ce Suisse est votre fait.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="392" syll="6" part="f">D'un Suisse a-t-il la taille ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="393">Quoi celui-ci, Monsieur, n'est pas à votre gré ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="394">Il en fallait prendre un gras, grand, joufflu, carré,</l>
+	<l id="395">Barbu de deux bons pieds, et qui fut fait de sorte, </l>
+	<l id="396">Que de son ventre seul, il peut boucher la porte.</l>
+	<l id="397">C'est un méchant ménage, et pour un tel logis,</l>
+	<l id="398">Il en faudrait un gros, ou du moins deux petits.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="399">Ces gros Suisses, Monsieur, avec leur barbe sale ;</l>
+	<l id="400">Et leur ventre de son, sont des Suisses_de_Bâle. </l>
+	<l id="401">Étant plus maigre qu'eux il sera plus dispos,</l>
+	<l id="402">Et je l'aimerais mieux comme il est, que plus gros.</l>
+	<l id="403" syll="6" part="i">Écoutez, et voyez.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="403" syll="6" part="f">Matame_Piatille</l>
+	<l id="404">Mafre dit que Monser voudre aver un bon drille,</l>
+	<l id="405">Per garder sty maison che ly garder pien moi. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="406" syll="10" part="i">En avez-vous gardé quelque autre_part ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="406" syll="2" part="f">Mon foi,</l>
+	<l id="407">Lautry chour un Monser tonner un Cometie,</l>
+	<l id="408">Tans son champre, il tient la dy fort bon companie.</l>
+	<l id="409">Dy fort pon fiolon, ly sthom afre moi pris,</l>
+	<l id="410">Per faire moi garder ly maison dy lochis, </l>
+	<l id="411">Ly voudrais pien pescher, car il afre in bel fame,</l>
+	<l id="412">Qu'un grand petit Monser parlit point à Montame,</l>
+	<l id="413">Il vient, chil pousser lui, coquin, dir lui, parti</l>
+	<l id="414">Chy lestre point coquin, moi toi lafre menti ;</l>
+	<l id="415">Ly donne un cou di pié dan mon cu par derrière, </l>
+	<l id="416">Et dir qu'il donner moi bien de cou ditrifiere,</l>
+	<l id="417">Titrifiere, à moi tiche, avec stuy gros martiau,</l>
+	<l id="418">Dil porte en ly fermant chil casser son musiau.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="419" syll="2" part="i">Fort bien.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="419" syll="10" part="f">Entendez-vous toute cette harangue ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="420">Le beau doute, j'entends toute sorte de langue. </l>
+	<l id="421">Je ris de son récit, le drôle n'est point sot.</l>
+</sp>
+<sp stage="laugh" who="BÉATRIX"><speaker>BÉATRIX, riant aussi.</speaker>
+	<l id="422">Et moi Monsieur, j'en ris sans entendre un seul mot.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="423" syll="3" part="i">Entra-t-il ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="423" syll="9" part="f">Lentry don si lentry par firnaitre ;</l>
+	<l id="424">La Matame safre ça, et ly veut que mon maistre,</l>
+	<l id="425">Chasser moi, mais party mon Maistre y jur son foi,  </l>
+	<l id="426">Que chestre pon quarson et qu'il chasser point moi.</l>
+	<l id="427">Y pour mon riconpans my tonne un grand pistole.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="428">Que ce Suisse pour nous était en bonne école ?</l>
+	<l id="429">Et qu'il me fait bien voir par sa naïveté,</l>
+	<l id="430">Qu'il a servi des gens tous pleins d'honnêteté, </l>
+	<l id="431">Béatrix a raison, il est sans artifice ;</l>
+	<l id="432">Et ce n'est pas la taille enfin qui fait le Suisse.</l>
+	<l id="433" syll="6" part="i">Comment vous nommez-vous ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="433" syll="2" part="m">Torften.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="433" syll="4" part="f">De quel Canton ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="434" syll="6" part="i">Dy Berne il être bon sty Canton.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="434" syll="3" part="f">Oui fort bon.</l>
+<stage type="aparte">À part.</stage>
+	<l id="435" syll="6" part="i">Faisons lui sa leçon,</l>
+<stage type="toward">À Béatrix.</stage>
+	<l id="435" syll="6" part="f">Allez dire à Climène, </l>
+	<l id="436">Que de descendre en bas elle prenne la peine,</l>
+	<l id="437">Et qu'elle vienne voir notre officier nouveau.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="438">J'y vais, notre cousin donne dans le panneau.</l>
+</sp>
+</div2>
+<div2 type="scene" n="3"><head>SCENE III. Le Beauceron, Le Basque.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="439" syll="2" part="i">Suisse. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="439" syll="4" part="m">Plaît-il Monser.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="439" syll="6" part="f">Il faut servir de zèle.</l>
+	<l id="440">Être exact, assidu, civil, hardi, fidèle. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="441" syll="3" part="i">Oui, Monser.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="441" syll="9" part="f">Gardez-vous d'être l'introducteur,</l>
+	<l id="442">De ces certains Messieurs, comme ce grand Monsieur,</l>
+	<l id="443">Qu'on voulait empêcher de parler à Madame.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="444">Oui, Monser, lafre fou dans sty maison son fame,</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="445">Non pas, mais vous saurez pour ne point perdre temps, </l>
+	<l id="446">Que je dois épouser la fille de céans ;</l>
+	<l id="447">Et que lorsque je vois le galant qui l'approche,</l>
+	<l id="448">La coquette toujours a sa défaite en poche,</l>
+	<l id="449">Je prétends l'empêcher et veux que sur ce point,</l>
+	<l id="450" syll="3" part="i">Vous soyez... </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="450" syll="6" part="f">Mais Monser tir fou ly craindre point,</l>
+	<l id="451">Si lestre son mari... sty Matame dy France,</l>
+	<l id="452">Aime avec ly Monser le ptit rechouissance.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="453" syll="6" part="i">Nous y donnerons ordre. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="453" syll="6" part="f">Un camarate à moi,</l>
+	<l id="454">Qui lafre pris un fam dan sty Paris, mon foi,</l>
+	<l id="455">Lestre riche, aure ly dans son pitit minache, </l>
+	<l id="456">Dy pon pip, dy pon vin, pon tabac pon formache</l>
+	<l id="457">Sty carogne dy fame y sty Monser Calan,</l>
+	<l id="458">Fisant sty suis cournar manchy tout son larchan.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="459">Si notre jeune oison prenant l'affirmative,</l>
+	<l id="460">Pour quelque protestant fait quelque tentative, </l>
+	<l id="461" syll="6" part="i">Il faudra m'avertir.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="461" syll="6" part="f">Moi lentendre point vous.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="462">Si la belle d'ici dont je dois être époux,</l>
+	<l id="463">Pour voir quelqu'un de ceux que son bel oeil attire ;</l>
+	<l id="464">Vous parlait pour l'un deux, il faudra me redire,</l>
+	<l id="465">Tout ce qu'elle aura dit, en quel temps, et comment. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="466">Oui Monser, j'il tir fou moi tout caillardement,</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="467">Bouche close ; il suffit, je vois venir Climène.</l>
+</sp>
+</div2>
+<div2 type="scene" n="4"><head>SCÈNE IV. Le Beauceron, Climène, Le Basque, Béatrix.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="468">Venez, que dites-vous du Suisse qu'on m'amène ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="469">Je le trouve fort bien s'il est à votre gré. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="470" syll="2" part="i">Voyez. </l>
+</sp>
+<sp stage="laugh" who="CLIMÈNE"><speaker>CLIMÈNE, riant.</speaker>
+	<l id="470" syll="10" part="f">Comme il est fait ? Ce Suisse est fort paré.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="471">Vous riez, c'est ainsi que l'on voit dans les rues,</l>
+	<l id="472">Ceux qui de leur pays viennent pour des recrues,</l>
+	<l id="473">L'innocence paraît dans cet habillement ;</l>
+	<l id="474">C'est celui qu'ils devraient conserver chèrement :</l>
+	<l id="475">Et ne jamais souffrir qu'un maître trop fantasque, </l>
+	<l id="476">Pour les mettre chez-lui les habillât en masque,</l>
+	<l id="477">Peut on se dispenser des modes d'un pays,</l>
+	<l id="478">Les habits qu'on leur voit sont-ce leurs vrais habits,</l>
+	<l id="479">Non, et j'appelle enfin ces âmes mercenaires,</l>
+	<l id="480">Des Suisses renégats des modes de leurs pères. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="481">Je veux croire avec vous qu'il est bien mieux ainsi,</l>
+	<l id="482">Et puisqu'il vous agrée, il me plaît fort aussi,</l>
+	<l id="483">À votre jugement il faut que je me rende :</l>
+	<l id="484" syll="6" part="i">Mais servira-t-il bien ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="484" syll="6" part="f">Parti li pel dimande.</l>
+	<l id="485">Chil voudre moi garder si pien ly porte à vous, </l>
+	<l id="486" syll="8" part="i">Que mon Maistre être pien content.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="486" syll="4" part="f">Il est à nous.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="487">Quand il sera content je serai satisfaite.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="488">Parbleu voilà pour nous la première fleurette,</l>
+	<l id="489">Elle est prise, et voit bien qu'il faut changer de ton :</l>
+	<l id="490">Le Suisse opère, il faut commencer tout de bon. </l>
+	<l id="491">Suisse, allez de ce pas vous poster à la porte, </l>
+	<l id="492">Le peuple est fort mutin ; mais il faut faire en sorte,</l>
+	<l id="493">Que sans confusion il donne son argent.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="494">Ô Monser, j'y n'y fair moi point dy manquement.</l>
+</sp>
+</div2>
+<div2 type="scene" n="5"><head>SCÈNE V. Le Beauceron, Climène.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="495">Cette acquisition est fort bonne, et ce Suisse </l>
+	<l id="496">Est comme je le veux, naïf sans artifice,</l>
+	<l id="497">Et nous allons avoir un peu plus de repos :</l>
+	<l id="498">Mais pour ne point avoir la populace à dos,</l>
+	<l id="499">Par un retardement dont déjà chacun crie,</l>
+	<l id="500">Il faudrait promptement fermer la loterie, </l>
+	<l id="501">En finir au plutôt les frais, et l'embarras ;</l>
+	<l id="502">Car enfin ainsi qu'eux, franchement, je suis las</l>
+	<l id="503">De tous les sots discours qu'on est forcé d'entendre</l>
+	<l id="504">Quant la tirerez-vous ? Ne saurait-on l'apprendre ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="505">Je ne sais ; mais enfin étant sans intérêt, </l>
+	<l id="506">On peut rendre l'argent si cela vous déplaît ;</l>
+	<l id="507">Même dès à présent on peut le faire dire.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="508">Qu'on ne se presse point, je veux bien qu'on la tire ;</l>
+	<l id="509">Cet espoir a pour moi quelque chose de doux,</l>
+	<l id="510">Car enfin à parler franchement entre-nous ; </l>
+	<l id="511">Cela ne se fait point sans que l'on en profite, </l>
+	<l id="512">Et vous devez avoir du moins un tiers de quitte,</l>
+	<l id="513">Sur ce pied qu'on la tire, autrement marché nul,</l>
+	<l id="514">Nous savons supputer, et suivant mon calcul :</l>
+	<l id="515">Ce qu'on y peut gagner, doit payer le carrosse, </l>
+	<l id="516">Les chevaux, les habits, et les frais de la noce.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="517">Quoi volant le public avoir le peuple à dos ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="518">Quoi prétendre employer tout cet argent en los ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="519" syll="3" part="i">Comment donc ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="519" syll="9" part="f">Dites-moi quelle cérémonie,</l>
+	<l id="520">Pensez-vous observer tirant la loterie ? </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="521">Je prétends pour ne point faire de mécontents,</l>
+	<l id="522" syll="6" part="i">Mêler tous les billets.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="522" syll="6" part="f">Quoi les noirs et les blancs ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="523">Sans doute, et que ce soit un laquais qui les tire,</l>
+	<l id="524" syll="6" part="i">Au hasard, et sans choix.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="524" syll="6" part="f">Ma foi je vous admire.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="525">Puis faire cacheter d'un cachet peu commun, </l>
+	<l id="526">Les boîtes où seront les billets d'un chacun :</l>
+	<l id="527">Éviter si l'on peut le bruit et la cohue,</l>
+	<l id="528">Et que fidèlement quelqu'un les distribue.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="529" syll="6" part="i">Sans les décacheter.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="529" syll="6" part="f">Je le prétends ainsi.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="530" syll="6" part="i">Et sans en supposer ?  </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="530" syll="6" part="f">Je le prétends aussi,</l>
+	<l id="531">Si je sais que quelqu'un ait une telle envie.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="532">Fi vous ne savez pas faire une loterie,</l>
+	<l id="533">Et ne méritez pas, dans un emploi si doux,</l>
+	<l id="534">La bonne opinion que le peuple a de vous.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="535" syll="6" part="i">Je ne vous entends point. </l>
+</sp>
+<sp stage="get/furniture" who="LE BEAUCERON"><speaker>LE BEAUCERON, tirant un livre de sa poche.</speaker>
+	<l id="535" syll="6" part="f">Voyez-vous bien ce livre ?</l>
+	<l id="536">C'est lui qui vous devrait avoir appris à vivre,</l>
+	<l id="537">Le voilà le Docteur qu'il fallait consulter,</l>
+	<l id="538">Au Palais tout exprès je le viens d'acheter,</l>
+	<l id="539">Et vais vous en citer quelque petit chapitre.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="540" syll="3" part="i">Qui l'a fait ? </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="540" syll="6" part="m">Un abbé plein d'esprit.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="540" syll="3" part="f">Sous quel titre.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="541" syll="6" part="i">Le titre en est divin.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="541" syll="4" part="f">Montrez le moi.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="541" syll="2" part="f">Tous doux,</l>
+	<l id="542">Il l'intitule, AVIS_AUX_TRÉSORIERS_DES_FOUS :</l>
+	<l id="543">C'est comme on nomme ceux qui font des loteries.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="544">Ce sont d'un esprit creux quelques plaisanteries.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="545">C'est un fort habille homme, et je vous en réponds,</l>
+	<l id="546">Écoutez vous verrez s'il en raisonne à fonds.</l>
+<stage type="read">Il lit.</stage>
+	<l id="547">Tout homme qui voudra faire une loterie,</l>
+	<l id="548">Saura pour première leçon,</l>
+	<l id="549">Que de son fonds du moins la troisième partie,</l>
+	<l id="550">Doit demeurer dans la maison. </l>
+	<l id="551">Voilà le premier point qu'il faut qu'on établisse,</l>
+	<l id="552" syll="6" part="i">Le fondement la base...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="552" syll="6" part="f">Est-il quelque justice,</l>
+	<l id="553">A piller le public ? et n'est-ce pas voler.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="554">C'est ce qu'il faut savoir ou ne s'en pas mêler,</l>
+	<l id="555">Voilà le premier point dont il faut qu'on se serve ; </l>
+	<l id="556">Et voici le second qu'il faut que l'on observe.</l>
+<stage type="read">Il lit.</stage>
+<poem type="vers">
+<lg n="1">
+	<l id="557">Quand le fonds grossit une fois ;</l>
+	<l id="558">Il faut dire que de trois mois,</l>
+	<l id="559">On ne tire la loterie ;</l>
+	<l id="560">Et cependant on doit savoir, </l>
+	<l id="561">Que quoique telle ou tel en crie :</l>
+	<l id="562">Il ne faut s'appliquer qu'à le faire valoir,</l>
+	<l id="563">Qu'il faut et sans crainte et sans trouble,</l>
+	<l id="564">Fermer l'oreille aux cris du peuple qui s'émeut,</l>
+	<l id="565">Et faire profiter jusques au dernier double, </l>
+	<l id="566">Au denier quatre si l'on peut :</l>
+</lg>
+</poem>
+	<l id="567">Voilà morbleu, voilà raffiner sur la chose.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="568">Quelques expédients que cet auteur propose, </l>
+	<l id="569">C'est un dépôt sacré que l'argent du Public,</l>
+	<l id="570" syll="6" part="i">En ferait-on trafic. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="570" syll="6" part="f">Si l'on en fait trafic.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="571">C'est ce que j'ignorais et ne suis point capable...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="572" syll="4" part="i">Vous l'ignoriez ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="572" syll="2" part="m">Sans doute.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="572" syll="6" part="f">Et morbleu de quoi diable,</l>
+	<l id="573">Vous ingérez vous donc si vous ne le savez ?</l>
+	<l id="574">De quoi vous sert l'esprit qu'on dit que vous avez ?</l>
+	<l id="575">Il fallait donc avant que la chose fut faite </l>
+	<l id="576">D'un livre tout pareil faire une bonne emplette,</l>
+	<l id="577">Apprendre chaque article et n'en omettre aucun.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="578">Mais j'en ferais scrupule et quand j'en aurais un :</l>
+	<l id="579" syll="3" part="i">Je ne puis...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="579" syll="9" part="f">Et cela ne fait peine à personne,</l>
+	<l id="580">Écoutez sur ce point comme l'auteur raisonne. </l>
+<stage type="read">Il lit.</stage>
+	<l id="581">Le scrupule en ce cas ne doit point s'écouter ;</l>
+	<l id="582">Et chacun doit savoir touchant les loteries,</l>
+	<l id="583">Que comme il est des fous pour faire des folies :</l>
+	<l id="584">Il n'est des gens censés que pour en profiter.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="585">Je ne puis me servir de cette Politique. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="586">Quand on la veut tirer voici ce qu'on pratique : </l>
+<stage type="read">Il lit.</stage>
+	<l id="587">Le tiers des billets noirs qu'on doit mettre à couvert,</l>
+	<l id="588">Doit être donné de concert,</l>
+	<l id="589">Avec ses gens faut s'entendre ;</l>
+	<l id="590">Et leur en faire échoir exprès : </l>
+	<l id="591" syll="3" part="i">Le profit...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="591" syll="9" part="f">Quel profit en pourrait-on attendre ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="592">C'est où je vous attends vous l'allez voir après.</l>
+<stage type="read">Il lit.</stage>
+<poem type="vers">
+<lg n="1">
+	<l id="593">Il faut que de concert un lot considérable,</l>
+	<l id="594">Et non pas un lot tel que tel,</l>
+	<l id="595">Se délivre au maître_d_hôtel : </l>
+	<l id="596">Qui pour trois_mois du moins défraie votre table</l>
+	<l id="597">Il faut faire profit des moindres petits lots,</l>
+	<l id="598">Les distribuer à propos ;</l>
+	<l id="599">Et pour fermer la bouche à la plainte secrète,</l>
+	<l id="600">Qui vient de ce qu'on n'a payé depuis quatre_ans, </l>
+	<l id="601">Ni portier, ni cocher, ni valet ni soubrette,</l>
+	<l id="602">Payer en billets noirs les gages à ses gens.</l>
+	<l id="603">Ah ! Voilà bien d'un fait tirer la quintessence,</l>
+	<l id="604">Autres à qui l'auteur prétend qu'on en dispense.</l>
+</lg>
+</poem>
+<stage type="read">Il lit.</stage>
+<poem type="vers">
+<lg n="1">
+	<l id="605">À l'égard du marchand, du sellier, du tailleur, </l>
+	<l id="606">Du boulanger, du rôtisseur,</l>
+	<l id="607">Il faut en sauvant l'apparence, </l>
+	<l id="608">Avec tous en secret être d'intelligence :</l>
+	<l id="609">Conter doucement avec eux,</l>
+	<l id="610">Lorsque l'on doit bientôt tirer les loteries, </l>
+	<l id="611">Et mettant dans leur boite un bon billet, ou deux,</l>
+	<l id="612">Acquitter ainsi leurs parties.</l>
+	<l id="613">Aussi bien le Proverbe dit,</l>
+	<l id="614">Que qui s'acquitte s'enrichit.</l>
+</lg>
+</poem>
+	<l id="615" syll="6" part="i">Que cet homme a d'esprit !</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="615" syll="6" part="f">Il n'est pas nécessaire,</l>
+	<l id="616" syll="6" part="i">Pour moi qui ne dois rien.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="616" syll="6" part="f">Ah ! Voici votre affaire.</l>
+<stage type="read">Il lit.</stage>
+<poem type="vers">
+<lg n="1">
+	<l id="617">Quand à ceux qui n'ont point de dettes à payer,</l>
+	<l id="618">Ni de gens mécontents, ils pourront employer ;</l>
+	<l id="619">Pour des lots dans leurs loteries,</l>
+	<l id="620">Des meubles, des tableaux, quelques tapisseries. </l>
+	<l id="621">Des montres, des points, des bijoux ;</l>
+	<l id="622">Quelques flambeaux d'argent, un bassin, une aiguière ;</l>
+	<l id="623">Et mettre pour beaucoup ce qui ne vaudra guère :</l>
+	<l id="624">C'est pour s'en bien défaire un moyen assez doux.</l>
+	<l id="625">On peut mettre de plus dedans cette occurrence, </l>
+	<l id="626">Jusqu'à son lit, sans conséquence ;</l>
+	<l id="627">Et quoi qu'il soit de cinq ou six_cents_francs au plus,</l>
+	<l id="628">Le faire effrontément valoir six_cents_écus.</l>
+</lg>
+</poem>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="629">D'accord mais sur ce point la semaine dernière,</l>
+	<l id="630">Tels eurent un procès sur semblable matière : </l>
+	<l id="631">On voulait le surplus le tour est délicat.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="632">Il est vrai sur ce point qu'un flandrin d'avocat,</l>
+	<l id="633">De figure fort longue, et de courte éloquence,</l>
+<note type="L">Cujas : Jurisconsulte français, brillant représentant de l'École historique du droit romain.</note>
+	<l id="634">Tira par ses cheveux Cujas à l'audience ;</l>
+	<l id="635">Et voulait qu'à le rendre ils fussent condamnés : </l>
+	<l id="636">Mais qu'en arriva-t-il ? Il n'eut qu'un pied de nez.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="637">Je craindrais du public le reproche ou la plainte ;</l>
+	<l id="638" syll="4" part="i">Et ne pourrais...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="638" syll="8" part="f">Chacun en use ainsi sans crainte,</l>
+	<l id="639">L'artisan fait ses lots d'un plat de son métier,</l>
+	<l id="640">Le bourgeois y met tout ce qu'il peut employer ; </l>
+	<l id="641">Sa vaisselle qui n'est que d'argent d'Allemagne :</l>
+	<l id="642">Le riche malaisé, sa maison de campagne,</l>
+	<l id="643">Le cuisinier y met des soupes de santé ;</l>
+	<l id="644">Le pâtissier chez lui met pour lot un pâté :</l>
+	<l id="645">La couturière y met des manteaux et des cottes ; </l>
+	<l id="646">Le cordonnier chez lui pour gros lot, met des bottes :</l>
+	<l id="647">Le marchand affamé, se montrant aussi fin,</l>
+	<l id="648">Fait chez lui le gros lot d'un garde magasin ;</l>
+	<l id="649">Et même l'autre jour chez un apothicaire,</l>
+	<l id="650">Pour un des moindres lots on mettait un clystère. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="651">Mais le peuple s'en moque et l'on devrait tâcher...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="652">Tant mieux c'est un plaisir qui lui coûte assez cher ; </l>
+	<l id="653">On peut à ses dépens lui permettre d'en rire.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="654" syll="1" part="i">Mais...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="654" syll="11" part="f">Contre cet auteur vous n'avez rien à dire,</l>
+	<l id="655">Quoi d'une loterie on aura l'embarras ; </l>
+	<l id="656">Et celui qui la fait n'en profiterait pas ?</l>
+	<l id="657">Sans cesse quelque fou qu'il faut que l'on écoute,</l>
+	<l id="658">Vous viendra sottement proposer quelque doute ?</l>
+	<l id="659">À chaque instant du jour il faudra pour un fat,</l>
+<note type="L">Interrogat : Ancien terme de pratique. Question faite par les juges ; l'ensemble des questions adressées devant le tribunal à l'une des parties. [L]</note>
+	<l id="660">Sur le nombre des lots subir interrogat ? </l>
+	<l id="661">Et prêt à la tirer dedans ce jour de crise ;</l>
+	<l id="662">On peut avec dépens condamner sa sottise ;</l>
+	<l id="663">Se venger à profit de son sot entretien,</l>
+	<l id="664">Se payer par ses mains, et l'on n'en ferait rien ;</l>
+	<l id="665">Il faudrait du bon sens avoir perdu l'usage, </l>
+	<l id="666">Allez de cet auteur parcourir chaque page ;</l>
+	<l id="667">Et tandis qu'à loisir vous lirez ces avis,</l>
+	<l id="668">Je vais auprès de vous écrire [à] mon pays.</l>
+</sp>
+<sp stage="toward/aparte" who="CLIMÈNE"><speaker>CLIMÈNE, à Béatrix à part.</speaker>
+	<l id="669" syll="6" part="i">Va porter mon billet.</l>
+</sp>
+</div2>
+<div2 type="scene" n="6"><head>SCÈNE VI.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="669" syll="6" part="f">Pendant que ce fantasque, </l>
+	<l id="670">Écrit, allons parler à notre Suisse Basque ; </l>
+	<l id="671">Il vient de débuter plaisamment, à ce fou,</l>
+	<l id="672">L'a pris pour dupe, et m'a fait rire tout mon saoul,</l>
+	<l id="673">Mais je le vois venir, de me voir il pétille,</l>
+	<l id="674" syll="3" part="i">Si quelqu'un...</l>
+</sp>
+</div2>
+<div2 type="scene" n="7"><head>SCÈNE VII. Le Basque, Béatrix.</head>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="674" syll="9" part="f">Pon chour fou Matame_Piatille,</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="675" syll="10" part="i">Laisse-là ton jargon nous sommes seuls. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="675" syll="2" part="f">Ma foi</l>
+	<l id="676">J'en suis ravi, tant mieux ; mais que dis-tu de moi ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="677">Que je crois que l'on peut dire à ton avantage,</l>
+	<l id="678">Que tu fais mieux le fou que tu ne fais le sage.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="679" syll="7" part="i">J'en demeure d'accord, mais... </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="679" syll="2" part="m">Quoi mais...</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="679" syll="3" part="f">Je voudrais,</l>
+	<l id="680" syll="8" part="i">T'apprendre à faire un peu la folle. </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="680" syll="4" part="f">Une autre fois.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="681">Ah ! Si tu me voulais faire sans conséquence,</l>
+	<l id="682">Sur notre hymen futur quelque petite avance.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="683" syll="6" part="i">Tu me prends pour une autre.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="683" syll="6" part="f">Ah ! Point du tout ma foi,</l>
+	<l id="684">Si je te prends jamais, je te prendrai pour moi.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="685" syll="4" part="i">J'entends quelqu'un. </l>
+</sp>
+<sp stage="abrupt/location" who="LE BASQUE"><speaker>LE BASQUE, allant brusquement à la porte.</speaker>
+	<l id="685" syll="8" part="f">Parti si toi l'est pien timeure,</l>
+	<l id="686">Ty lafre biau cogner, chy loufre d'un cartheure</l>
+	<l id="687" syll="10" part="i">Si chil prent mon libarte ô party... quoi ?</l>
+</sp>
+<sp stage="kiding" who="BÉATRIX"><speaker>BÉATRIX, se moquant de lui.</speaker>
+	<l id="687" syll="2" part="f">Tais-toi,</l>
+	<l id="688" syll="3" part="i">Ce n'est rien.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="688" syll="9" part="f">Comment donc te moques tu de [moi] ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="689">On peut dans cette salle aisément nous surprendre.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+<note type="L">Taudis : Aujourd'hui et par dégradation de sens, petit logement misérable, malpropre. [L]</note>
+	<l id="690" syll="6" part="i">Viens dedans mon taudis. </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="690" syll="6" part="f">Non, mais je veux t'apprendre, </l>
+	<l id="691">Que je voudrais parler à ton maître aujourd'hui.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="692">Quelqu'un heurte à la porte et je crois que c'est lui[.]</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="693" syll="3" part="i">Ouvre lui.</l>
+</sp>
+<sp stage="search" who="LE BASQUE"><speaker>LE BASQUE, cherchant la clef.</speaker>
+	<l id="693" syll="9" part="f">Qu'ai-je fait de la clef de la porte ?</l>
+	<l id="694" syll="3" part="i">La voici.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="694" syll="6" part="m">Va donc vite il attend.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="694" syll="3" part="f">Et qu'importe.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="695">PréParons le billet que ma maîtresse écrit, </l>
+	<l id="696">À Léandre, Il verra que le tout est d'esprit ;</l>
+	<l id="697" syll="4" part="i">Mais je le vois.</l>
+</sp>
+</div2>
+<div2 type="scene" n="8"><head>SCÈNE VIII. Léandre, Béatrix, Le Basque.
+</head>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="697" syll="8" part="f">Et bien ne puis-je voir Climène ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="698">Si vous vous en flattez votre espérance est veine,</l>
+	<l id="699">Et si vous m'en croyez, retournez sur vos pas,</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="700" syll="2" part="i">Pourquoi ? </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="700" syll="10" part="f">Notre bourru ne l'abandonne pas, </l>
+	<l id="701">Et depuis que tantôt avec vous il l'a vue,</l>
+	<l id="702">À l'obséder ainsi son âme est résolue,</l>
+	<l id="703">Ce maudit Beauceron, pour la mieux tourmenter,</l>
+	<l id="704">A fait mille serments de ne la plus quitter,</l>
+	<l id="705">Il dit qu'on fait ici des tours_de_passe_passe, </l>
+	<l id="706">Qu'il veut être témoin de tout ce qu'il se passe,</l>
+	<l id="707">Qu'il prétend y mettre ordre, et qu'il veut empêcher</l>
+	<l id="708">Que pas un soupirant ne la puisse approcher ;</l>
+	<l id="709">Il vient de s'enfermer dans sa chambre avec elle.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="710">Ah, que pour mon Amour la fortune est cruelle ! </l>
+	<l id="711">Quoi donc m'étant flatté du plaisir de la voir ;</l>
+	<l id="712">Il faut perdre à la fois sa vue et mon espoir ;</l>
+	<l id="713">Voir qu'à de si beaux noeuds on fasse violence ?</l>
+	<l id="714">Ah ! Béatrix ce coup accable ma constance.</l>
+</sp>
+<sp stage="give" who="BÉATRIX"><speaker>BÉATRIX, lui donnant un billet.</speaker>
+	<l id="715">Avecque ce billet prenez un peu d'espoir, </l>
+	<l id="716">Et jugez si Climène a dessein de vous voir,</l>
+	<l id="717">Et si son coeur pour vous de tendresse est capable.</l>
+</sp>
+<sp stage="read" who="LÉANDRE"><speaker>LÉANDRE, après avoir lu.</speaker>
+	<l id="718">Je n'en saurais douter, le tour est admirable :</l>
+	<l id="719">Que ne te dois-je point, je n'y manquerai pas,</l>
+	<l id="720">Béatrix, dis lui bien que je vais de ce pas ; </l>
+	<l id="721">En suivant cet avis éloigner le fantasque ;</l>
+	<l id="722" syll="8" part="i">Mais il me faut ici quelqu'un.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="722" syll="4" part="f">Prenez le Basque.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="723">Et s'il s'en aperçoit, et demande pourquoi</l>
+	<l id="724" syll="4" part="i">Il est dehors ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="724" syll="8" part="f">Allez je prends cela pour moi, </l>
+	<l id="725">Je l'excuserai bien, c'est à quoi je m'engage. </l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="726">Il faut faire pour nous un autre personnage,</l>
+	<l id="727" syll="2" part="i">Basque.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="727" syll="10" part="f">Et jouer encor un tour aussi subtil.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="728">Et bien me voilà prêt, mais de quoi s'agit-il ?</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="729">Je t'instruirai de tout, j'engage ma parole,</l>
+	<l id="730">Qu'auprès du Beauceron il jouera bien son rôle, </l>
+	<l id="731">Et qu'il lui va donner à courre comme il faut :</l>
+	<l id="732" syll="4" part="i">Adieu je sors.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="732" syll="8" part="f">Et moi [je] remonte là haut.</l>
+</sp>
+</div2>
+</div1>
+<div1 type="acte" n="3"><head>ACTE III</head>
+<div2 type="scene" n="1"><head>SCÈNE PREMIÈRE.</head>
+<sp stage="alone" who="LE BEAUCERON"><speaker>LE BEAUCERON, seul.</speaker>
+	<l id="733">Eh Suisse, Béatrix, eh Champagne la Brie, </l>
+	<l id="734">La peste soit des lots et de la loterie,</l>
+	<l id="735" syll="6" part="i">Quelle confusion ! </l>
+</sp>
+</div2>
+<div2 type="scene" n="2"><head>SCÈNE II. Le Beauceron, Béatrix.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="735" syll="6" part="f">Monsieur, que voulez-vous ? </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="736">De grâce dites-moi, d'où viennent tous ces fous,</l>
+	<l id="737">Dont auprès de Martin, la chambre est toute pleine ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="738">À donner leur argent ils ont assez de peine.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="739">Quoi notre nouveau Suisse au lieu de s’aguerrir,</l>
+	<l id="740" syll="5" part="i">Les laisse entrer ? </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="740" syll="7" part="f">Le Suisse est allé voir mourir,</l>
+	<l id="741">Sa femme, qui dit-on est prête à rendre l'âme.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="742">Elle prend bien son temps pour mourir cette femme,</l>
+	<l id="743">Que Diable n'attend-elle au moins encor un jour,</l>
+	<l id="744" syll="6" part="i">Qui prend garde à la porte ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="744" syll="6" part="f">Attendant son retour,</l>
+	<l id="745" syll="3" part="i">Champagne... </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="745" syll="0" part="f">Ce maraud laisse entrer tout le monde[.]</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="746">Il est constant Monsieur, il faut que je l'en gronde ;</l>
+	<l id="747" syll="6" part="i">Et j'y vais de ce pas.</l>
+</sp>
+</div2>
+<div2 type="scene" n="3"><head>SCÈNE III.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="747" syll="6" part="f">C'est fort bien fait à toi </l>
+	<l id="748">Quel sabbat, quel fracas ! Ah je suis hors de moi ;</l>
+	<l id="749">Ce désordre est enfin tout ce que j'appréhende.</l>
+</sp>
+</div2>
+<div2 type="scene" n="4"><head>SCÈNE IV. Le Beauceron, Champagne.</head>
+<sp who="CHAMPAGNE"><speaker>CHAMPAGNE.</speaker>
+	<l id="750">Avec empressement un homme vous demande. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="751" syll="3" part="i">Que veut-il ?</l>
+</sp>
+<sp who="CHAMPAGNE"><speaker>CHAMPAGNE.</speaker>
+	<l id="751" syll="3" part="m">Je ne sais.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="751" syll="6" part="f">Mais comment est-il fait ?</l>
+</sp>
+<sp who="CHAMPAGNE"><speaker>CHAMPAGNE.</speaker>
+	<l id="752">C'est un homme qui porte un fort petit collet,</l>
+	<l id="753">Avec un habit noir, enfin c'est ce me semble,</l>
+	<l id="754">Quelque façon d'Abbé, du moins il leur ressemble.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+<note type="L">Bibus : Terme de mépris, employé uniquement dans la locution de bibus, qui signifie sans valeur, sans importance. [L]</note>
+	<l id="755">Qu'il entre, ce sera quelque Abbé_de_bibus,  </l>
+	<l id="756">Ah ! Que ce nom d'Abbé, fait à Paris d'abus.</l>
+	<l id="757">Mille Abbés du faux coin en dérobent le titre,</l>
+	<l id="758">Qui ne sauraient tenir qu'au moulin leur chapitre,</l>
+	<l id="759">Et comme c'est un vol qui n'est point corrigé,</l>
+<note type="L">Friquet : Nom d'une espèce de moineau. [L]</note>
+	<l id="760">On voit multiplier ces friquets du Clergé, </l>
+	<l id="761">C'est une qualité qu'un chacun s'administre,</l>
+	<l id="762">Monsieur l'Abbé dit-on, il n'est pas jusqu'au cuistre,</l>
+	<l id="763">Qui pour être honoré n'en usurpe le nom,</l>
+	<l id="764">On en trouve par tout trente faux, pour un bon,</l>
+	<l id="765">Qui vont en beaux esprits débiter leur science, </l>
+<note type="L">Billon : Bas argent affiné avec de la casse d'orfévre, sans usage d'eau forte. [L]</note>
+	<l id="766">On a mis au billon les faux nobles en France,</l>
+	<l id="767">Ah ! Si l'on y mettait pour faire tout égal,</l>
+	<l id="768">Tous ces usurpateurs du titre abbatial ;</l>
+	<l id="769">Le sort des vrais abbés égalerait le nôtre,</l>
+	<l id="770">Ah cet avis enfin vaudrait je crois bien l'autre, </l>
+	<l id="771">Il vient je m'en doutais et c'est un cuistre aussi ;</l>
+	<l id="772" syll="4" part="i">Que me veut-il ?</l>
+</sp>
+</div2>
+<div2 type="scene" n="5"><head>SCÈNE V. Le Beauceron, Le Basque.</head>
+<sp who="LE BASQUE"><speaker>LE BASQUE, vêtu en abbé.</speaker>
+	<l id="772" syll="8" part="f">Jouons bien notre rôle ici,</l>
+<stage type="wave">Lui faisant de grandes révérences.</stage>
+	<l id="773">Monsieur puis qu'un hasard me donne la licence,</l>
+	<l id="774">De vous pouvoir ici faire la révérence...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="775">Monsieur sans compliment votre civilité...  </l>
+</sp>
+<sp stage="wave" who="LE BASQUE"><speaker>LE BASQUE, lui faisant la révérence.</speaker>
+	<l id="776">Je sais ce que je dois à votre qualité...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="777">Trêve de révérence il suffit d'une couple,</l>
+	<l id="778">Monsieur en quatre mots j'ai le jarret peu souple,</l>
+	<l id="779" syll="3" part="i">Finissons</l>
+</sp>
+<sp stage="wave" who="LE BASQUE"><speaker>LE BASQUE, continuant.</speaker>
+	<l id="779" syll="3" part="m">Je dois trop...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="779" syll="6" part="f">Vous l'avez déjà dit,</l>
+	<l id="780">Si vous me les devez je vous en fais crédit ; </l>
+	<l id="781">Que voulez vous de moi ? Que le Ciel vous confonde,</l>
+	<l id="782" syll="6" part="i">Si vous ne répondez.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="782" syll="6" part="f">S'il faut que je réponde,</l>
+	<l id="783">Je vous dirai Monsieur que je suis Beauceron.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="784" syll="3" part="i">Que m'importe ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="784" syll="9" part="f">Et cousin de votre vigneron.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="785" syll="6" part="i">Et que me fait cela. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="785" syll="6" part="f">J'ai même l'avantage,</l>
+	<l id="786">D'être l'un des neveux du curé du village ;</l>
+	<l id="787">J'ai su depuis huit jours que vous étiez ici.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="788" syll="2" part="i">D'accord.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="788" syll="4" part="m">J'en suis fort aise.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="788" syll="6" part="f">Et moi fort aise aussi.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="789" syll="6" part="i">Que vous vous portez bien !</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="789" syll="6" part="f">Qui vous dit le contraire ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="790" syll="6" part="i">Vous vous mariez donc ? </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="790" syll="6" part="f">Cela se pourra faire.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="791" syll="9" part="i">Et votre épouse est jeune et belle.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="791" syll="3" part="f">L'on le croit.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="792" syll="6" part="i">Je m'appelle La_Roche.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="792" syll="6" part="f">Et bien La_Roche soit.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="793">Pour goûter sous l'hymen les plaisirs de la vie,</l>
+	<l id="794" syll="6" part="i">Vous irez au pays ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="794" syll="6" part="f">Oui, s'il m'en prend envie.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="795" syll="6" part="i">Vous demeurez céans ? </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="795" syll="6" part="f">Toujours si je n'en sors.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="796" syll="6" part="i">Vous manque-t-on souvent ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="796" syll="6" part="f">Tant que je suis dehors.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="797">Pour vous rendre mes soins mon ardeur est si forte.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="798">Eh morbleu voulez-vous finir de quelque sorte.</l>
+	<l id="799">Beauceron trop poli, parce que vous savez </l>
+	<l id="800">Faire vingt_pieds de veau, de deux que vous avez, </l>
+	<l id="801">Voulez-vous m'insulter ? Et venir par bravades,</l>
+<note type="L">Gambade : Fig. Faire la gambade, payer en gambades, payer en monnaie de singe, se défendre de payer une dette par toutes sortes de raisons, répondre à une demande sérieuse par des plaisanteries. [L]</note>
+	<l id="802">Me payer le respect qu'on me doit en gambades.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="803" syll="3" part="i">Mais Monsieur...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="803" syll="9" part="f">Mais voilà la porte, et me voici,</l>
+	<l id="804">Choisissez de conclure, ou de sortir d'ici,</l>
+	<l id="805">Toutes vos questions lassent ma patience. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="806">Et bien je vais Monsieur conclure en diligence ;</l>
+	<l id="807">Et rendre mon discours plus clair dessus cela</l>
+<note type="l">Barbara : Mot forgé par les scolastiques pour désigner mnémoniquement une forme de syllogisme. [L]</note>
+	<l id="808">Qu'un syllogisme n'est, fut-il en barbara.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="809">Ô le fâcheux pédant ! Dépêchez je vous prie,</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="810">Chez Oronte on tira dès hier la loterie ; </l>
+	<l id="811">J'étais près d'une table où l'on distribuait</l>
+	<l id="812">La boite et les billets, de qui les demandait,</l>
+	<l id="813">Chacun voulant les siens, plusieurs s'en approchèrent</l>
+	<l id="814">Et la firent pencher ; quelques boîtes tombèrent,</l>
+	<l id="815">J'en pris une, et voulus voir sa suscription : </l>
+	<l id="816">In_capite_libri ; j'aperçus votre nom,</l>
+	<l id="817">Je la serrai, de peur qu'elle ne fut perdue ;</l>
+	<l id="818">Et dès hier sans la nuit je vous l'aurais rendue :</l>
+	<l id="819">Trop content de pouvoir quand je le crois le moins,</l>
+	<l id="820">Vous rendre ce service, et vous prouver mes soins. </l>
+</sp>
+<sp stage="get" who="LE BEAUCERON"><speaker>LE BEAUCERON, prenant sa boîte.</speaker>
+	<l id="821">Que ne vous dois-je point ? Dedans cette mêlée,</l>
+	<l id="822">Sans vous ma boite était ou perdue ou volée :</l>
+	<l id="823">Que je vous sais bon gré de n'être point larron ?</l>
+	<l id="824">Ah ! Je vous reconnais ici pour Beauceron ;</l>
+	<l id="825">Et je vous qualifie à ces marques insignes,  </l>
+	<l id="826">Cousin du directeur général de mes vignes :</l>
+	<l id="827">Mais puisqu'enfin pour moi, vous avez pris ce soin,</l>
+	<l id="828">De ce qu'il en sera vous serez le témoin.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="829" syll="6" part="i">Monsieur il me suffit...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="829" syll="6" part="f">Ah ! Monsieur_de_La_Roche,</l>
+	<l id="830" syll="3" part="i">Demeurez. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="830" syll="3" part="m">J'obéis.</l>
+</sp>
+<sp stage="get" who="LE BEAUCERON"><speaker>LE BEAUCERON, tirant des ciseaux et ouvrant la boëte et ses billets.</speaker>
+	<l id="830" syll="6" part="f">J'ai des ciseaux en poche,</l>
+	<l id="831" syll="6" part="i">Voyons dans ce premier.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="831" syll="6" part="f">S'il pouvait être noir.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="832" syll="6" part="i">Ah ! Parbleu, je commen...</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="832" syll="2" part="m">Et bien.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="832" syll="4" part="f">À ne rien voir,</l>
+	<l id="833">Deux et trois tous pareils alors qu'on se propose,</l>
+	<l id="834" syll="6" part="i">De gagner... Ah ! Ma foi.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="834" syll="1" part="m">Quoi ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="834" syll="5" part="f">Je vois quelque chose,</l>
+	<l id="835">C'est du noir ; Oui c'en est : numéro_vingt_et_six. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="836" syll="" part="i">Si c'était le gros lot ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="836" syll="6" part="f">Voyons, trois_cent_Louis.</l>
+	<l id="837">Morbleu trois_cent_Louis, n'ai-je point la berlue, </l>
+	<l id="838">Lisons trois_cent_Louis non j'ai fort bonne vue,</l>
+	<l id="839">Ah ! Monsieur_de_La_Roche, honneur des Beaucerons,</l>
+	<l id="840">Vigneron plus heureux que tous les vignerons, </l>
+	<l id="841">D'avoir pour son cousin un homme si fidèle,</l>
+	<l id="842">Si rempli d'équité, de bonne foi, de zèle.</l>
+	<l id="843">Civil, officieux, et désintéressé,</l>
+	<l id="844">Ah ! Pourquoi des tantôt ne vous ai-je embrassé ?</l>
+	<l id="845">Mais je prétends enfin réparer cette faute. </l>
+</sp>
+<sp stage="away" who="LE BASQUE"><speaker>LE BASQUE, se retirant.</speaker>
+	<l id="846">Ah ! Vous m'enfoncerez, Monsieur plus d'une côte.</l>
+</sp>
+<sp stage="watch" who="LE BEAUCERON"><speaker>LE BEAUCERON, regardant son bon billet.</speaker>
+	<l id="847">Et vous témoin muet de tant de probité,</l>
+	<l id="848">Digne certificat de son intégrité.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="849">Si vous me soupçonniez ceci vous désabuse.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="850">Ah ! Monsieur mille fois je vous demande excuse ; </l>
+	<l id="851">Oublions le passé, je vous tiens à présent,</l>
+	<l id="852">Pour un homme d'honneur et surtout bienfaisant.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="853">Comme je n'aspirais qu'à vous rendre service,</l>
+	<l id="854">J'excuse le transport qui m'a fait injustice ;</l>
+	<l id="855">Et vous honore trop pour en dire un seul mot, </l>
+	<l id="856">Si vous voulez tantôt vous aurez votre lot :</l>
+	<l id="857">On les doit délivrer, et même l'heure approche ;</l>
+	<l id="858" syll="6" part="i">Je prends congé de vous.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="858" syll="6" part="f">Ah ! Monsieur_de_la_Roche.</l>
+	<l id="859">Je suis reconnaissant, et vous me faites tort,</l>
+	<l id="860">De me quitter ainsi, le présent n'est pas fort ; </l>
+	<l id="861" syll="10" part="i">Mais daignez accepter ces vingt_louis.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="861" syll="2" part="f">De grâce,</l>
+	<l id="862" syll="2" part="i">Croyez...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="862" syll="10" part="f">Dans votre coeur je sais ce qui se passe. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="863" syll="3" part="i">L'intérêt...</l>
+</sp>
+<sp stage="give" who="LE BEAUCERON"><speaker>LE BEAUCERON, lui donnant une bourse.</speaker>
+	<l id="863" syll="9" part="f">Je le sais mais enfin je prétends.</l>
+</sp>
+<sp stage="get" who="LE BASQUE"><speaker>LE BASQUE, la prenant.</speaker>
+	<l id="864">C'est pour vous obliger, Monsieur que je les prends.</l>
+</sp>
+<sp stage="kiss" who="LE BEAUCERON"><speaker>LE BEAUCERON, l'embrassant.</speaker>
+	<l id="865" syll="9" part="i">Adieu venez me voir quelques fois. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="865" syll="3" part="f">Je l'espère,</l>
+<stage type="aparte">À part.</stage>
+	<l id="866" syll="3" part="i">Il en tient.</l>
+</sp>
+<sp stage="turn" who="LE BEAUCERON"><speaker>LE BEAUCERON, se retournant.</speaker>
+	<l id="866" syll="3" part="m">Serviteur.</l>
+</sp>
+</div2>
+<div2 type="scene" n="6"><head>SCÈNE VI.</head>
+<sp stage="alone" who="LE BEAUCERON"><speaker>LE BEAUCERON, seul.</speaker>
+	<l id="866" syll="6" part="f">Non je ne puis m'en taire ;</l>
+	<l id="867">Je ne sauris assez admirer mon bonheur,</l>
+	<l id="868">Ce que c'est que d'avoir affaire aux gens d'honneur :</l>
+	<l id="869">Un ami fait tirer chez lui sa loterie,</l>
+	<l id="870">Pour avoir ses billets le peuple presse et crie, </l>
+	<l id="871">Ma boite tombe à bas, un inconnu présent,</l>
+	<l id="872">Sans savoir à qui c'est la ramasse, la prend ;</l>
+	<l id="873">Voit mon nom, le connaît, la rapporte lui-même :</l>
+	<l id="874">J'ouvre trois billets blancs, et vois au quatrième ;</l>
+	<l id="875">Numéro_vingt_et_six, c'est être bienheureux,  </l>
+	<l id="876">Je m'en vais recevoir cet argent ; mais je veux</l>
+	<l id="877">En sortant que le Suisse en ait seul connaissance,</l>
+	<l id="878">Qu'on me croie céans, de peur qu'en mon absence :</l>
+	<l id="879">Si quelqu'un la savait on ne trouvât moyen,</l>
+	<l id="880">D'introduire quelqu'un sans que j'en susse rien : </l>
+	<l id="881">Allons voir si le Suisse est de retour ; son zèle...</l>
+	<l id="882">Mais Climène paraît que Diable cherche-t-elle.</l>
+</sp>
+</div2>
+<div2 type="scene" n="6"><head>SCÈNE VI. Le Beauceron, Climène.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="883">Est-ce pour un galant que l'amour en argus,</l>
+	<l id="884">Vous poste en sentinelle ou vous met à_l_affût ?</l>
+	<l id="885">Venez-vous voir quittant votre chambre si vite, </l>
+	<l id="886">Si vous ne pourrez point trouver un lièvre au gîte</l>
+	<l id="887">Ou si quelque portrait d'un métal peu commun,</l>
+	<l id="888">Sur le ventre du Suisse a fait passer quelqu'un,</l>
+	<l id="889">Qui puisse avecque vous lier un tête_à_tête ?</l>
+	<l id="890">Oui, car je doute enfin vous connaissant peu bête : </l>
+	<l id="891">Voyant vos yeux si gais, si brillants et si beaux,</l>
+	<l id="892">Que vous vouliez tirer votre poudre aux moineaux.</l>
+	<l id="893">Ce mouchoir bas et fait d'une dentelle claire,</l>
+	<l id="894">Ce sein plus découvert qu'il n'est à l'ordinaire,</l>
+	<l id="895">Ce bras qu'un [gant] trop court laisse voir à demi, </l>
+	<l id="896">Ce pied sur les talons trop hauts mal affermi.</l>
+	<l id="897">Ces petits moucherons mis en diverse place,</l>
+	<l id="898">Dont vous savez si bien parqueter votre face :</l>
+	<l id="899">Ces brocarts bigarrés, et leur diversité, </l>
+	<l id="900">Ce tourne-broche d'or qui vous pend au côté ; </l>
+<note type="L">Nonpareilles : En mercerie, sorte de ruban fort étroit. [L]</note>
+	<l id="901">Ce fatras de rubans chargés de nonpareilles,</l>
+	<l id="902">Ces contre-poids brillants pendus à vos oreilles,</l>
+	<l id="903">Cette coiffure en l'air, ce tas de cheveux blonds,</l>
+	<l id="904">Dont les coins ampoulés sont lardés de poinçons,</l>
+	<l id="905">Et vos façons de plus en tout si peu communes, </l>
+	<l id="906">Font voir que tout cela n'est pas mis pour des prunes.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="907">Ne voulez-vous songer qu'à me persécuter ?</l>
+	<l id="908">Et n'être ingénieux que pour me tourmenter ?</l>
+	<l id="909">La plus rare beauté veut que l'art la seconde,</l>
+	<l id="910">Il faut être à la mode, ou renoncer au monde, </l>
+	<l id="911">Outre que je ne vois dans mon ajustement,</l>
+	<l id="912">Rien que de fort modeste, à parler franchement,</l>
+	<l id="913">Tout vous choque, et sur tout vous voulez me contraindre.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="914">Il est vrai j'ai grand tort cousine de me plaindre.</l>
+	<l id="915">Je devais sans troubler tantôt votre entretien </l>
+	<l id="916">Avec ces deux Messieurs, passer sans dire rien</l>
+	<l id="917">Je devais avec eux pour flatter votre attente</l>
+	<l id="918">Laisser agoniser votre pudeur mourante,</l>
+	<l id="919">Et voir d'un oeil tranquille, et plus commode enfin</l>
+	<l id="920">Un reste de vertu qui tirait à la fin, </l>
+	<l id="921">Je crois que sur ce pied j'aurais l'heur de vous plaire,</l>
+	<l id="922">Mais on en dirait trop si je pouvais m'en taire,</l>
+	<l id="923">Je suis sur ce sujet difficile à ferrer,</l>
+	<l id="924">Et ne fais pas façon de vous le déclarer.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="925">Des discours si piquants ont un peu trop de suite ; </l>
+	<l id="926">Mais sur quoi pouvez-vous censurer ma conduite ?</l>
+	<l id="927">Ai-je dans mes habits rien qu'on puisse blâmer ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="928" syll="1" part="i">Non.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="928" syll="11" part="f">Rien dans mes discours qui vous doive alarmer ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="929" syll="1" part="i">Non.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="929" syll="11" part="f">Rien dans l'entretien contre la bienséance ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="930" syll="1" part="i">Non. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="930" syll="11" part="f">Sur quoi fondez-vous donc tant de défiance ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="931">Voyez vous les habits, les discours, l'entretien ;</l>
+	<l id="932">Cela c'est quelque chose, et si cela n'est rien ;</l>
+	<l id="933">C'est votre coeur qui donne entrée à la fleurette ;</l>
+	<l id="934">C'est entre cuir et chair que vous êtes coquette ;</l>
+	<l id="935">Et je voudrais enfin pour voir mes feux contents, </l>
+	<l id="936">Avec moins du dehors avoir plus du dedans.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="937">Je vous entends toujours plaindre de quelque chose.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="938">Je trouve auprès de vous toujours quelqu'un qui cause.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="939">Puis-je être auprès des gens et ne leur dire mot ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="940">Et puis-je l'endurer sans passer pour un sot ? </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="941" syll="6" part="i">La civilité veut...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="941" syll="6" part="f">Afin que sans surprise,</l>
+	<l id="942">L'amour de notre hymen face un Hymen de mise,</l>
+	<l id="943">Qui n'ait pour compagnon jamais le repentir,</l>
+	<l id="944">De mes infirmités je veux vous avertir :</l>
+	<l id="945">Et vous pourrez conter là-dessus ; je vous aime,</l>
+	<l id="946">Trop et trop peu, deux mots expliquent cet emblème,</l>
+	<l id="947">Trop pour ne pas vouloir devenir votre époux,</l>
+	<l id="948">Trop peu pour ne vouloir que la moitié de vous ;</l>
+	<l id="949">Et souffrir, me donnant lorsque je vous achète,</l>
+	<l id="950">Qu'une moitié se donne, et que l'autre se prête : </l>
+	<l id="951">Cette première règle est sans exception,</l>
+	<l id="952">Je tiens un peu beaucoup à mon opinion ;</l>
+	<l id="953">Je ne me contrains guerre, et même je m'en pique.</l>
+	<l id="954">Je suis souvent chagrin, et quelquefois critique :</l>
+	<l id="955">Je suis vieux, ombrageux, d'assez méchante humeur ; </l>
+	<l id="956">Si je ne suis pas beau, je ne fais point de peur :</l>
+	<l id="957">Mais naturellement j'ai de la défiance,</l>
+	<l id="958">Beaucoup de jalousie, et peu de complaisance ;</l>
+	<l id="959">Enfin mon plus beau trait c'est quinze_mille_francs,</l>
+	<l id="960">Que je mange ou je bois, s'il me plaît tous les ans. </l>
+	<l id="961">Cependant je prétends si l'Hymen en décide,</l>
+	<l id="962">Être de votre coeur seul pilote et seul guide :</l>
+	<l id="963">Que dans votre entretien autre que moi n'ait part,</l>
+	<l id="964">Rendre votre air coquet un peu plus campagnard ;</l>
+	<l id="965">Et qu'en faveur des soins que j'ai pris à vous plaire, </l>
+	<l id="966">Votre amour vagabond devienne sédentaire.</l>
+	<l id="967">Je veux vous tenir lieu de galant, de mari ;</l>
+	<l id="968">D'Adonis, de Phoebus, de cher, de favori ;</l>
+	<l id="969">Que ce coeur soit à nous, et jamais ne permette ;</l>
+	<l id="970">Que quelque autre Apollon conduise ma brouette. </l>
+	<l id="971">En peu de mots voilà matière à décider,</l>
+	<l id="972">Vous verrez si cela vous peut accommoder,</l>
+	<l id="973">Et me direz tantôt quelle est votre pensée.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="974" syll="3" part="i">Sans attendre...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="974" syll="9" part="f">Et cela n'est pas chose pressée ;</l>
+	<l id="975" syll="6" part="i">Je n'ai pas le loisir. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="975" syll="1" part="m">Mais... </l>
+</sp>
+<sp stage="entrance" who="LE BEAUCERON"><speaker>LE BEAUCERON, la faisant rentrer.</speaker>
+	<l id="975" syll="5" part="f">Mais c'en est assez,</l>
+	<l id="976">Vous me direz tantôt ce que vous en pensez.</l>
+	<l id="977">M'en voila délivré, courons en diligence,</l>
+	<l id="978">Recevoir cet argent, mais cachons notre absence,</l>
+	<l id="979">Je vais donner mon ordre, au Suisse sur ce point.</l>
+	<l id="980" syll="3" part="i">Le voici. </l>
+</sp>
+</div2>
+<div2 type="scene" n="8"><head>SCÈNE VIII. Le Beauceron, Le Basque, vêtu en Suisse.</head>
+<sp stage="location" who="LE BASQUE"><speaker>LE BASQUE, dans l'entrée.</speaker>
+	<l id="980" syll="6" part="f">Chyl tir toi parti qui lentry point,</l>
+	<l id="981">Toi ly veut voir Montam chi lestre point un peste.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="982" syll="6" part="i">Qu'est-ce Canton_de_Berne.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="982" syll="6" part="f">Il my rompre mon tête,</l>
+	<l id="983">Un Gascon pour lentrer jil jeter son chapiau,</l>
+	<l id="984">D'un cou de mon libarte au mitan di russiau.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="985">Vous avez fort bienfait...mais Suisse votre femme, </l>
+	<l id="986">À ce que l'on m'a dit est preste à rendre l'âme.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="987">Ô point chi ly reviendre, un Monser Medeçain</l>
+	<l id="988">Tir moi qu'il être rien, qu'il moury que timain.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="989">Le répit n'est pas grand, son sens froid me fait rire, </l>
+	<l id="990">Ce n'est rien, un Monsieur Médecin vient de dire, </l>
+	<l id="991">Que ce n'est que demain que sa femme mourra,</l>
+	<l id="992">Ah vous n'en êtes pas plus ému que cela ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="993" syll="9" part="i">Ô ly connestre pien Medicain.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="993" syll="3" part="f">Une affaire</l>
+	<l id="994">M'oblige de sortir, il sera nécessaire,</l>
+	<l id="995">Si quelqu'un me demande, après m'avoir cherché, </l>
+	<l id="996">De dire que je suis dans ma chambre empêché,</l>
+	<l id="997">Même à ceux du logis, à moins que de me suivre.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="998">Chil tir qu'il tormi vou pien fort et qu'il être ivre.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="999">J'aimerais mieux encor que l'on me crut dehors,</l>
+	<l id="1000">Qu'ivre dans le logis, je crains bien si je sors, </l>
+	<l id="1001">Que ce Suisse ingénu ne gâte le mystère,</l>
+	<l id="1002">Je suis un peu pressé voici ce qu'il faut faire,</l>
+	<l id="1003">Je veux quoi que dehors, qu'on me croie céans,</l>
+	<l id="1004">Comme la loterie attire bien des gens,</l>
+	<l id="1005">Pour donner leur argent, il faut à tous leur dire, </l>
+	<l id="1006">Que l'on n'en reçoit plus, que demain on la tire,</l>
+	<l id="1007">Et pour les empêcher de vous persécuter,</l>
+	<l id="1008">Il faut ne point répondre et les laisser heurter.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1009" syll="3" part="i">Oui, Monser.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1009" syll="9" part="f">Et surtout ne point ouvrir la porte,</l>
+	<l id="1010">Jusques à mon retour à personne, il m'importe, </l>
+	<l id="1011" syll="4" part="i">Qu'on soit exact.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1011" syll="8" part="f">Sur fou party qu'il lentrera, </l>
+	<l id="1012" syll="9" part="i">Rien point d'aut que mon Maistre ou pien moi...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1012" syll="3" part="f">Bon cela,</l>
+	<l id="1013">C'est assez et je sors après cette assurance.</l>
+<stage type="away">Il s'en va.</stage>
+</sp>
+<sp stage="aparte" who="LE BASQUE"><speaker>LE BASQUE, à part.</speaker>
+	<l id="1014" syll="3" part="i">Il en tient.</l>
+</sp>
+<sp stage="turn" who="LE BEAUCERON"><speaker>LE BEAUCERON, se retournant.</speaker>
+	<l id="1014" syll="9" part="f">Mais surtout cachez bien mon absence.</l>
+	<l id="1015" syll="6" part="i">À tous ceux du logis. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1015" syll="6" part="f">Ô fou me lafre dit.</l>
+<stage type="aparte">À part.</stage>
+	<l id="1016" syll="4" part="i">Qu'il est dupe.</l>
+</sp>
+<sp stage="turn" who="LE BEAUCERON"><speaker>LE BEAUCERON, se retournant.</speaker>
+	<l id="1016" syll="1" part="m">Si...</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1016" syll="3" part="f">Quoi Monser.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1016" syll="4" part="f">J'entends du bruit.</l>
+	<l id="1017" syll="6" part="i">Cela suffit je sors.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1017" syll="6" part="f">Chil louvre fou sty porte.</l>
+</sp>
+</div2>
+<div2 type="scene" n="9"><head>SCÈNE IX.</head>
+<sp stage="alone" who="BÉATRIX"><speaker>BÉATRIX, seule.</speaker>
+	<l id="1018">Enfin il est dehors, que Belzébuth l'emporte,</l>
+	<l id="1019">Sans oublier quiconque en aura du souci,</l>
+	<l id="1020">Je suis depuis une heure en sentinelle ici, </l>
+	<l id="1021">Pour voir s'il sortirait, combien il a de peine,</l>
+	<l id="1022">À sortir, mais allons avertir Climène,</l>
+	<l id="1023" syll="6" part="i">Ne vois-je pas Léandre ?</l>
+</sp>
+</div2>
+<div2 type="scene" n="10"><head>SCÈNE DERNIÈRE. Léandre, Béatrix, Le Basque.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1023" syll="6" part="f">Étiez-vous à_l_affût ?</l>
+	<l id="1024" syll="6" part="i">Pour être ici sitôt.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1024" syll="6" part="f">Depuis une heure et plus,</l>
+	<l id="1025">J'attendais sur le pas d'une porte voisine, </l>
+	<l id="1026" syll="3" part="i">Qu'il sortit.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1026" syll="6" part="f">L'on n'a point éventé notre mine.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1027">Mais quand reviendra-t-il, dis moi te l'a-t-il dit ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1028">Quoi qu'il fasse, il ne peut revenir qu'à la nuit, </l>
+	<l id="1029">Oronte loge loin d'ici, quoi qu'il se presse...</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1030">Tant mieux, je vais donc voir ta charmante maîtresse. </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1031" syll="2" part="i">Venez.</l>
+</sp>
+<sp stage="toward" who="LÉANDRE"><speaker>LÉANDRE, à son valet.</speaker>
+	<l id="1031" syll="10" part="f">Mais souviens toi qu'il faut bien achever.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1032" syll="5" part="i">Vivez en repos.</l>
+<stage type="toward">À Béatrix.</stage>
+	<l id="1032" syll="1" part="m">[Toi...]</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1032" syll="6" part="f">Je viens te retrouver.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1033">D'accord, et nous pourrons nous sentant de la Fête,</l>
+	<l id="1034">Régler notre entretien dessus leur tête_à_tête.</l>
+</sp>
+</div2>
+</div1>
+<div1 type="acte" n="4"><head>ACTE IV</head>
+<div2 type="scene" n="1"><head>SCÈNE PREMIÈRE.</head>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1035">À la fin j'ai trouvé moyen d'entrer céans,  </l>
+	<l id="1036">La porte est à présent ouverte à tous venants :</l>
+	<l id="1037">Grâce au Suisse qui dort et qui sans doute est ivre,</l>
+	<l id="1038">C'est un fâcheux maraud dont le Ciel me délivre ;</l>
+	<l id="1039">S'il n'était endormi j'aurais pu me venger, </l>
+	<l id="1040">Ce coquin m'a cent fois pensé faire enrager, </l>
+	<l id="1041">Et des que je venais me montrer à la porte ;</l>
+	<l id="1042">Me la fermait au nez très rudement, n'importe ;</l>
+	<l id="1043">Je la lui garde bonne, et devant qu'il soit peu,</l>
+	<l id="1044">Nous conterons ensemble et nous verrons beau jeu ;</l>
+	<l id="1045">Je sais qu'il ne l'a fait que pour [me] faire niche : </l>
+	<l id="1046">Mais de coups_de_bâton le Ciel m'a fait peu chiche.</l>
+	<l id="1047">Où se sont donc fourrés tous les gens du logis,</l>
+	<l id="1048">Mais n'aperçois-je pas Monsieur_Martin ?</l>
+</sp>
+</div2>
+<div2 type="scene" n="2"><head>SCÈNE II. Le Gascon, Martin.</head>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+<note type="L">Quid vis : Latin, "que veux-tu ?".</note>
+	<l id="1049" syll="2" part="i">Quid_vis.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1049" syll="10" part="f">Que vous parliez François dites franc je vous prie,</l>
+	<l id="1050">Quand prétend-t-on céans tirer la loterie ? </l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1051">Cette affaire demande une uniformité,</l>
+	<l id="1052">De candeur, de loisir et de sagacité.</l>
+	<l id="1053">Un auteur très sensé dit que l'exactitude,</l>
+	<l id="1054">Se trouve rarement avec la promptitude.</l>
+	<l id="1055">Le peuple cependant abordant à milliers, </l>
+	<l id="1056">Et la foule causant des débats journaliers,</l>
+	<l id="1057">Du contraste, du bruit, d'autres choses fâcheuses,</l>
+	<l id="1058">Des altercations même contentieuses,</l>
+	<l id="1059">Je suscrits aujourd'hui les boites de ma main,</l>
+	<l id="1060">Et l'on prétend tirer les billets des demain. </l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1061">Dieu me damne j'en suis au comble de la joie, </l>
+	<l id="1062">Pour me mettre en repos je n'ai que cette voie,</l>
+	<l id="1063">Comment à chaque jour je crève dans ma peau,</l>
+	<l id="1064">J'ai toujours aux talons quelque fâcheux nouveau,</l>
+	<l id="1065">Après moi sans quartier sans cesse quelqu'un crie, </l>
+	<l id="1066">Et si l'on ne tirait bientôt la loterie...</l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1067">Eh ! Qu'importe à ces gens qu'on fasse cet effort ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1068">Comment diable qu'importe, il importe très fort,</l>
+	<l id="1069">Les gens que je vous dis qui m'obsèdent sans cesse,</l>
+	<l id="1070">Sont six créanciers miens ; comme chacun d'eux presse, </l>
+	<l id="1071">Je me suis à la fin résolu d'assigner,</l>
+	<l id="1072">Leurs dettes sur les lots que je m'en vais gagner,</l>
+	<l id="1073">Brûlant d'être payés jugez s'il leur importe.</l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1074">Quoi vous croyez payer vos dettes de la sorte ?</l>
+	<l id="1075">Et vos créanciers fous au suprême degré, </l>
+	<l id="1076">Prennent pour hypothèque un lot mal assuré ?</l>
+	<l id="1077">C'est vouloir les berner, depuis quand l'espérance,</l>
+	<l id="1078">Pour payer des débits a-t-elle cours en France ?</l>
+	<l id="1079">Si vous avez dessein de payer ces Messieurs,</l>
+	<l id="1080">Croyez-moi cherchez leur un autre fond ailleurs. </l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1081">Vous m'embarrassez fort, à votre loterie,</l>
+	<l id="1082">Ferait-on dites-moi quelque friponnerie ?</l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1083">Vous avez tort, Monsieur, d'avoir un tel soupçon.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1084" syll="11" part="i">Veut-on favoriser quelqu'un des gros lots ?</l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1084" syll="1" part="f">Non.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1085">Comment donc tous ces lots que céans on doit faire,  </l>
+	<l id="1086" syll="8" part="i">N'est-ce pas de l'argent content ?</l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1086" syll="4" part="f">La chose est claire,</l>
+	<l id="1087">Mais il faut pour avoir les gros lots de céans,</l>
+	<l id="1088" syll="3" part="i">Les gagner.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+<note type="L">Cadedis : Jurement qu'on met habituellement dans la bouche des Gascons. [L]</note>
+	<l id="1088" syll="9" part="f">Cadedis c'est comme je l'entends,</l>
+	<l id="1089">Je prétends du gros lot acquitter quatre dettes,</l>
+	<l id="1090">Et le gagner s'entend ; quelle mine vous faites. </l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1091">Je vois gagnant des lots que tout ira fort bien,</l>
+	<l id="1092">Mais qui les payera si vous ne gagnez rien ?</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1093">Cela ne se peut pas, que diable allez vous dire ?</l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1094">Je crois que vous n'aurez pas grand sujet d'en rire.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1095" syll="6" part="i">Comment vous le croyez ? </l>
+</sp>
+<sp who="MARTIN"><speaker>MARTIN.</speaker>
+	<l id="1095" syll="6" part="f">Oui je vous en réponds.</l>
+</sp>
+<sp who="LE GASCON"><speaker>LE GASCON.</speaker>
+	<l id="1096">Je ne gagnerai rien ? Et bien nous le verrons :</l>
+	<l id="1097">Je vous ai franchement dit toute mon affaire,</l>
+	<l id="1098">Il me faut quatre lots tout au moins pour la faire,</l>
+	<l id="1099">Si je ne gagne rien je prétends... Vous verrez.</l>
+	<l id="1100">Ne m'en prendre qu'à vous et vous m'en répondrez. </l>
+</sp>
+</div2>
+<div2 type="scene" n="3"><head>SCÈNE III.</head>
+<sp stage="alone" who="MARTIN"><speaker>MARTIN, seul.</speaker>
+	<l id="1101">À moi Monsieur à moi cet homme n'est pas sage, </l>
+	<l id="1102">A-t-on jamais tenu de semblable langage ;</l>
+	<l id="1103">S'il n'a pas quatre lots il s'en va prendre à moi,</l>
+	<l id="1104">Il a perdu l'esprit, mais quelqu'un vient je crois :</l>
+	<l id="1105">De peur que ce n'était quelque fou comme l'autre ; </l>
+	<l id="1106">Sortons de cette chambre et montons dans la nôtre.</l>
+</sp>
+</div2>
+<div2 type="scene" n="4"><head>SCÈNE IV.</head>
+<sp stage="alone" who="LE BEAUCERON"><speaker>LE BEAUCERON, seul.</speaker>
+	<l id="1107">Oui je suis pris pour dupe et vois la fausseté</l>
+	<l id="1108">La boite est supposée et le cuistre aposté ;</l>
+	<l id="1109">C'est un tour qu'on m'a fait j'ai reçu chez Oronte ;</l>
+	<l id="1110">Ma véritable boite et j'en ai pour mon conte ; </l>
+	<l id="1111">Et douze billets blancs me coûtent vingt_Louis,</l>
+	<l id="1112">J'en crève de dépit ; numéro_vingt_et_six</l>
+	<l id="1113">Est un enfant bâtard de cette loterie,</l>
+	<l id="1114">Que l'on y désavoue et que chacun décrie,</l>
+	<l id="1115">Pouvais-je humainement me parer de tels coups, </l>
+	<l id="1116">Ah ! Que Paris abonde en fripons, en filous ;</l>
+	<l id="1117">En batteurs_de_pavé de qui la métairie,</l>
+	<l id="1118">Le revenu, le fonds consiste en industrie,</l>
+	<l id="1119">Et qui n'ont ni rubans ni plumes ni collet, </l>
+	<l id="1120">Qu'au dépens du tribut qu'ils doivent au gibet, </l>
+	<l id="1121">Ce Monsieur_de_la_Roche est un filou ; sans doute,</l>
+	<l id="1122">Mais outre le chagrin de l'argent qui m'en coûte,</l>
+	<l id="1123">De peur d'être berné je n'ose m'en vanter ;</l>
+	<l id="1124">Ah ce qui doit encor ici m'inquiéter,</l>
+	<l id="1125">Plus que le déplaisir d'une semblable perte, </l>
+	<l id="1126">C'est d'avoir en entrant trouvé la porte ouverte :</l>
+	<l id="1127">Le Suisse de son long sur son lit endormi,</l>
+	<l id="1128">Peut-être que quelqu'un l'a fermée à demi,</l>
+	<l id="1129">En sortant du logis, ou c'est quelque mystère,</l>
+	<l id="1130">Il est nuit et je veux me cacher et me taire. </l>
+	<l id="1131">Si l'on me croit dehors j'en puis être éclairci,</l>
+	<l id="1132">Et voir sans être vu ce qui se passe ici :</l>
+	<l id="1133" syll="6" part="i">Quelqu'un vient écoutons.</l>
+</sp>
+</div2>
+<div2 type="scene" n="5"><head>SCÈNE V. Béatrix, Le Beauceron.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1133" syll="6" part="f">Il est nuit l'heure presse,</l>
+	<l id="1134">Et je crois qu'il est temps d'avertir ma maîtresse ;</l>
+	<l id="1135">Et notre Beauceron pourrait bien revenir, </l>
+	<l id="1136">Climène avec Léandre a pu s'entretenir,</l>
+	<l id="1137">Depuis qu'il est dehors ils n'ont bougé d'ensemble.</l>
+</sp>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="1138" syll="6" part="i">Quoi Léandre est céans ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1138" syll="6" part="f">Quand un hasard assemble,</l>
+	<l id="1139">Deux amants que l'amour unit en même temps,</l>
+	<l id="1140">Il se passe ma foi des moments bien plaisants : </l>
+	<l id="1141">On cajole on badine, on ne songe qu'à plaire,</l>
+	<l id="1142">L'oeil devient plus brillant qu'il n'est à l'ordinaire :</l>
+	<l id="1143">Un certain rouge au teint donne un nouvel éclat,</l>
+	<l id="1144">On a de l'enjouement le sang bout le coeur bat.</l>
+	<l id="1145">On s'entretient un temps puis on fait quelques pauses ; </l>
+	<l id="1146">On se fait, on se dit mille sortes de choses :</l>
+	<l id="1147">De mille plaisants mots on larde l'entretien ;</l>
+	<l id="1148">Et sans le tête_à_tête enfin l'amour n'est rien.</l>
+</sp>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="1149" syll="6" part="i">La peste qu'elle en sait.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1149" syll="6" part="f">Je juge par moi-même,</l>
+	<l id="1150">Du plaisir que l'on a d'être avec ce qu'on aime ; </l>
+	<l id="1151">Le Basque et moi voyions tantôt nos feux contents,</l>
+	<l id="1152">Nous avons assez bien employé notre temps.</l>
+	<l id="1153">Enfin à sa manière il me contait sa peine,</l>
+	<l id="1154">Il était mon Léandre et j'étais sa Climène ;</l>
+	<l id="1155">L'amour dans ce logis était pris au collet, </l>
+	<l id="1156">Et je disais pour lors tel maître tel valet ;</l>
+	<l id="1157">C'est un plaisant garçon et pas un n'en approche,</l>
+	<l id="1158">Qu'il a plaisamment fait le Monsieur_de_La_Roche.</l>
+	<l id="1159">Et pour faire sortir d'ici le_Beauceron,</l>
+	<l id="1160">Qu'il a bien contrefait son visage et son ton : </l>
+	<l id="1161">Les vingt_Louis en sont une assez bonne marque.</l>
+</sp>
+<sp stage="low" who="LE BEAUCERON"><speaker>LE BEAUCERON, bas.</speaker>
+<note type="L">Masque : Terme familier d'injure dont on se sert quelquefois pour qualifier une jeune fille, une femme, et lui reprocher sa laideur ou sa malice. [L]</note>
+	<l id="1162">Ah ! Masque c'est donc vous qui conduisez la barque.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1163">D'abord qu'il a trouvé numéro_vingt_et_six</l>
+	<l id="1164">Il a crû bonnement que les trois_cent_Louis,</l>
+	<l id="1165">L'attendaient tous contez, il est sorti sur l'heure,  </l>
+	<l id="1166">Comme nous l'espérions, il est bon ou je meure ;</l>
+	<l id="1167">On lui garde des lots par ma foi ce magot,</l>
+	<l id="1168">Mériterait d'avoir des cornes pour son lot.</l>
+</sp>
+<sp stage="aparte" who="LE BEAUCERON"><speaker>LE BEAUCERON, à part.</speaker>
+	<l id="1169" syll="6" part="i">Avis au Lecteur.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1169" syll="6" part="f">Mais il doit savoir je pense,</l>
+	<l id="1170">Que l'on l'a pris pour dupe et j'en ris par avance, </l>
+	<l id="1171">Ce n'est qu'entre ses dents qu'on le verra pester,</l>
+	<l id="1172">Il est trop glorieux pour s'en venir vanter ;</l>
+	<l id="1173">Je voudrais bien avoir le plaisir de l'entendre,</l>
+	<l id="1174">Mais je ne vois venir Climène ni Léandre ;</l>
+	<l id="1175">Allons les séparer dedans cet entretien, </l>
+	<l id="1176">Ils passeront la nuit si l'on ne leur dit rien.</l>
+</sp>
+</div2>
+<div2 type="scene" n="6"><head>SCÈNE VI.</head>
+<sp stage="alone" who="LE BEAUCERON"><speaker>LE BEAUCERON, seul</speaker>
+	<l id="1177">Ah ! ah ! chacun ici cajole à tour de rôle,</l>
+	<l id="1178">Léandre est seul auprès de Climène et le drôle,</l>
+	<l id="1179">Avec ceux du logis était donc du complot,</l>
+	<l id="1180">Pour me faire acheter l'apparence d'un lot, </l>
+	<l id="1181">Ah ! Mégère : ah ! Serpent : oui cette fine mouche,</l>
+	<l id="1182">De l'honneur de Climène est la pierre de touche,</l>
+	<l id="1183">Et ne se défend pas de garder le manteau ;</l>
+	<l id="1184">Pourvu que la traîtresse ait sa part au gâteau,</l>
+	<l id="1185">Maudite Béatrix peste d'une famille, </l>
+	<l id="1186">Pernicieux brûlot de l'honneur d'une fille,</l>
+	<l id="1187">Écueil de sa pudeur c'est toi qui la séduis, </l>
+	<l id="1188">Qui lui donne le jour un avant goût des nuits :</l>
+	<l id="1189">Pour veiller dessus eux, je n'avais que le Suisse,</l>
+	<l id="1190">Ils ont pour l'enivrer employé l'artifice, </l>
+	<l id="1191">Et ce pauvre garçon étendu sur son lit,</l>
+	<l id="1192">A semblé me vouloir dire qu'on me trahit.</l>
+	<l id="1193">Il semblait exhalant une vineuse haleine,</l>
+	<l id="1194">S'excuser de sa faute et condamner Climène ;</l>
+	<l id="1195">Et vouloir en ronflant me dire à mon retour, </l>
+	<l id="1196">Que malgré lui Bacchus a fait entrer l'amour :</l>
+	<l id="1197">Ce Monsieur_de_la_Roche est valet de Léandre,</l>
+	<l id="1198">Il s'appelle le Basque et je le viens d'apprendre,</l>
+	<l id="1199">Je ne le connais point mais je prétends ravoir...</l>
+	<l id="1200">Quelqu'un vient écoutons sans qu'on nous puisse voir. </l>
+</sp>
+</div2>
+<div2 type="scene" n="7"><head>SCÈNE VII. Léandre, Climène, Béatrix.</head>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1201">Faut-il nous séparer ? Que cet ordre est sévère.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1202">J'en demeure d'accord cela ne vous plaît guerre,</l>
+	<l id="1203">Pour quitter ce qu'on aime il n'est jamais trop tard,</l>
+	<l id="1204">Cependant il est temps de faire bande à part.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1205">Je vois bien qu'il me faut éloigner de Climène,  </l>
+	<l id="1206">Mais souffre en la quittant que je flatte ma peine,</l>
+	<l id="1207">Laisse agir mon respect et ma flamme en ce lieu,</l>
+	<l id="1208">Jusqu'au dernier moment de ce funeste adieu :</l>
+	<l id="1209">Le mortel déplaisir où cet adieu me plonge,</l>
+	<l id="1210">Me fait envisager mon bonheur comme un songe, </l>
+	<l id="1211">Un demi-jour a vu sa naissance et sa fin,</l>
+	<l id="1212">Madame, et cet effet de mon mauvais destin :</l>
+	<l id="1213">Me fait appréhender de me voir plus à plaindre,</l>
+	<l id="1214">Qu'un brutal dont l'ardeur s'efforce à vous contraindre,</l>
+	<l id="1215">Et que je percerais plutôt de mille coups, </l>
+	<l id="1216">Que de souffrir jamais qu'il devient votre époux.</l>
+</sp>
+<sp stage="low" who="LE BEAUCERON"><speaker>LE BEAUCERON, bas.</speaker>
+	<l id="1217" syll="6" part="i">Ah ! Le fâcheux rival.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1217" syll="6" part="f">Cette plainte m'offense,</l>
+	<l id="1218">Et mon amour vous doit tenir lieu d'assurance ;</l>
+	<l id="1219">Ce cousin de nos coups n'a pu se garantir,</l>
+	<l id="1220">Loin de s'en alarmer il faut s'en divertir, </l>
+	<l id="1221">Flatter en le jouant notre ardeur mutuelle,</l>
+	<l id="1222">Lui faire chaque jour quelque pièce nouvelle,</l>
+	<l id="1223">C'est un provincial épais matériel,</l>
+	<l id="1224">Qui dupe au dernier point se croit spirituel.</l>
+	<l id="1225">De tous autres enfin son humeur le discerne, </l>
+	<l id="1226">Et [de] pareils lourdauds méritent qu'on les berne.</l>
+</sp>
+<sp stage="low" who="LE BEAUCERON"><speaker>LE BEAUCERON, bas.</speaker>
+	<l id="1227">C'est encor trop d'honneur, où m'étais-je fourré ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1228">Si j'y puis quelque chose il doit être assuré ;</l>
+	<l id="1229">Que nous le bernerons de la bonne manière,</l>
+	<l id="1230">Et qu'à m'en divertir je serai la première. </l>
+</sp>
+<sp stage="low" who="LE BEAUCERON"><speaker>LE BEAUCERON, bas.</speaker>
+	<l id="1231" syll="6" part="i">Je me le tiens pour dit :</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1231" syll="6" part="f">Et le Basque je crois,</l>
+	<l id="1232">Ne négligera pas ses soins non plus que moi,</l>
+	<l id="1233">De ce que nous ferons vous serez avertie.</l>
+</sp>
+<sp stage="low" who="LE BEAUCERON"><speaker>LE BEAUCERON, bas.</speaker>
+	<l id="1234">Vous faites pour le coup fort mal votre partie.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1235">Je connais votre amour vous connaissez le mien, </l>
+	<l id="1236">Il faut que notre adieu borne notre entretien :</l>
+	<l id="1237">C'est perdre en vains discours les moments qui se passent,</l>
+	<l id="1238">Séparons nous, la nuit et mon devoir vous chassent[.]</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1239" syll="6" part="i">Quand nous reverrons-nous ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1239" syll="2" part="m">Demain.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1239" syll="1" part="m">Où ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1239" syll="3" part="f">Dans ce lieu.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1240" syll="6" part="i">Vous le saurez du Basque. </l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1240" syll="4" part="m">Adieu Madame.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1240" syll="2" part="f">Adieu.</l>
+</sp>
+</div2>
+<div2 type="scene" n="8"><head>SCÈNE VIII.</head>
+<sp stage="alone" who="LE BEAUCERON"><speaker>LE BEAUCERON, seul.</speaker>
+	<l id="1241">J'en tiens, ils ont assez agité la matière, </l>
+	<l id="1242">Je suis pris pour un sot de plus d'une manière,</l>
+	<l id="1243">Je suis suffisamment éclairci de leurs feux,</l>
+	<l id="1244">Et je serai cocu des demain si je veux :</l>
+	<l id="1245">Je n'ai qu'à l'épouser c'est une affaire faite, </l>
+	<l id="1246">Ceci ne va pas mal, ah ! petite coquette,</l>
+	<l id="1247">Vous me donnez d'avance et ce coeur empaumé,</l>
+	<l id="1248">Coupe le noeud d'Hymen avant qu'il soit formé :</l>
+	<l id="1249">Sans craindre ni prévoir ma juste réprimande,</l>
+	<l id="1250">Vous laissez fourrager le pré que je marchande ; </l>
+	<l id="1251">Et me croyez d'humeur à vous donner la main,</l>
+<note type="L">Regain : Nom donné à la seconde coupe des prairies naturelles et aux dernières coupes des prairies artificielles. [L]</note>
+	<l id="1252">Quand pour moi votre honneur n'aura que du regain,</l>
+	<l id="1253">Et mon amour pour vous tiendrait encor pied-ferme ;</l>
+	<l id="1254">Allez de la vertu vous n'êtes qu'un faux germe,</l>
+	<l id="1255">Vous n'êtes de l'honneur qu'un indigne avorton : </l>
+	<l id="1256">Et vous n'en connaissez tout au plus que [le] nom,</l>
+	<l id="1257">Leur adresse et leurs soins ont enivré le Suisse,</l>
+	<l id="1258">Mais en voulant me nuire ils m'ont rendu service,</l>
+	<l id="1259">Léandre sans cela n'eut pu se rendre ici,</l>
+	<l id="1260">Et mon coeur de leurs feux n'eut pu s'être éclairci ; </l>
+	<l id="1261">C'est dans cette maison le seul qui m'est fidèle,</l>
+	<l id="1262">De l'ingénuité c'est un parfait modèle ;</l>
+	<l id="1263">Et pour ce Suisse enfin ma bonté se résout,</l>
+	<l id="1264">Mais quelqu'un vient encor écoutons jusqu'au bout.</l>
+</sp>
+</div2>
+<div2 type="scene" n="9"><head>SCÈNE IX. Béatrix, Le Beauceron, caché.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1265" syll="2" part="i">Basque.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1265" syll="10" part="f">C'est Béatrix elle appelle le Basque,</l>
+	<l id="1266">Examinons-le avant que de lever le masque.</l>
+</sp>
+</div2>
+<div2 type="scene" n="10"><head>SCÈNE X. Le Beauceron, Béatrix, Le Basque.</head>
+<sp stage="hesitate/drunk" who="LE BASQUE"><speaker>LE BASQUE, faisant des faux pas comme un homme qui a bu et tenant une lanterne.</speaker>
+	<l id="1267" syll="3" part="i">Que veux-tu.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1267" syll="9" part="f">Pour dormir prends tu pas bien ton temps ?</l>
+	<l id="1268">Notre bourru dans peu doit se rendre céans,</l>
+	<l id="1269">Il est dans ce moment prêt à rentrer peut-être.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1270" syll="2" part="i">Qu'importe. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1270" syll="10" part="f">C'est le Suisse, oui lui-même ! Ah le traître. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1271">Par ma foi finissant tantôt notre entretien,</l>
+	<l id="1272">J'ai bu neuf ou dix coups qui m'ont fait bien du bien.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1273">Il parle bon Français, ah ! Ah Canton de Berne,</l>
+	<l id="1274">Vous êtes du complot aussi quand on me berne.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1275">Qu'on vend dans ce quartier d'admirable sirop[.] </l>
+</sp>
+<sp stage="throw/location" who="BÉATRIX"><speaker>BÉATRIX, jetant sa lanterne à bas.</speaker>
+	<l id="1276">Mais veux-tu me brider le nez de ton falot.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1277">À traits fréquents et longs j'ai vidé trois bouteilles,</l>
+	<l id="1278">Qui m'ont morbleu qui m'ont fait dormir à merveilles.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1279">Et si pendant ce temps le cousin fut venu,</l>
+	<l id="1280">Ou qu'il fut même entré sans que tu l'eusses vu. </l>
+	<l id="1281">C'est une occasion qui pourrait s'être offerte,</l>
+	<l id="1282">Et quelqu'un aurait pu laisser la porte ouverte.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1283">Oui-da comme tu dis cela se pouvait bien.</l>
+	<l id="1284">Ta raison est fort bonne et même... Il n'en est rien.</l>
+	<l id="1285" syll="9" part="i">Laissons-là le passé dis moi donc. </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1285" syll="1" part="m">Qu'est-ce ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1285" syll="2" part="f">Écoute.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1286" syll="6" part="i">Te voilà beau garçon.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1286" syll="4" part="m">N'est-il pas vrai [?]</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1286" syll="2" part="f">Sans doute. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1287" syll="6" part="i">Que le coquin est fou.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1287" syll="6" part="f">Faut-il encor longtemps,</l>
+	<l id="1288">Faire soir et matin sentinelle céans.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1289">Cela pourra cesser si le Ciel nous exauce.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1290">Ah ! Le vilain Monsieur, que ce Monsieur_de_Beauce. </l>
+<note type="L">Cornard : Terme d'injure. Celui dont la femme est infidèle.[L]</note>
+	<l id="1291">Je me tromperais fort s'il n'était pas cornard.</l>
+</sp>
+<sp stage="low" who="LE BEAUCERON"><speaker>LE BEAUCERON, bas.</speaker>
+	<l id="1292">Vous en aurez menti Suisse de Vaugirard.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1293">C'est assez raisonner ne bois de la soirée,</l>
+	<l id="1294">Et tâche à rattraper ta raison égarée.</l>
+	<l id="1295">Si le Beauceron vient ne lui dis que deux mots, </l>
+	<l id="1296">Il vaut mieux en moins dire et parler à propos ;</l>
+	<l id="1297">Jusques à son retour prends bien garde à la porte.</l>
+	<l id="1298" syll="2" part="i">Adieu.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1298" syll="10" part="f">Quoi tu voudrais me quitter de la sorte ?</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1299">Tes discours à présent n'auront jamais de fin.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1300" syll="6" part="i">Encor un petit mot[.] </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1300" syll="6" part="f">Ah ! Que tu sens le vin.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1301" syll="6" part="i">Que j'aime à t'embrasser.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1301" syll="6" part="f">Que je hais un ivrogne. </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE, la voulant embrasser.</speaker>
+	<l id="1302" syll="3" part="i">Béatrix.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX, se retirant, rentre.</speaker>
+	<l id="1302" syll="3" part="m">Laisse-moi.</l>
+</sp>
+<sp stage="fall" who="LE BASQUE"><speaker>LE BASQUE, tombe.</speaker>
+	<l id="1302" syll="6" part="f">Peste de la carogne.</l>
+	<l id="1303">À l'entendre on croirait ma foi que je suis saoul,</l>
+	<l id="1304">Je l'aimerais encor je serais un grand fou ;</l>
+	<l id="1305">Tu me quittes je vais te rendre la pareille, </l>
+	<l id="1306">Et ne veux désormais aimer que ma bouteille :</l>
+	<l id="1307">Mais en nous retirant gardons de nous heurter.</l>
+</sp>
+</div2>
+<div2 type="scene" n="11"><head>SCÈNE DERNIÈRE.</head>
+<sp stage="alone" who="LE BEAUCERON"><speaker>LE BEAUCERON, seul.</speaker>
+	<l id="1308">Tous sont d'intelligence et je n'en puis douter,</l>
+	<l id="1309">À trafiquer d'amour chacun ici s'exerce,</l>
+	<l id="1310">Par de différents soins on fait même commerce : </l>
+	<l id="1311">J'allais en l'épousant me coiffer comme il faut,</l>
+	<l id="1312">Ah mon honneur je pense allait faire un beau saut ;</l>
+	<l id="1313">Et vous Suisse à deux mains moule de plus d'un masque,</l>
+	<l id="1314">Vous êtes un fripon Monsieur_l_Abbé le Basque :</l>
+	<l id="1315">Qui diable eut jamais pu le voyant si naïf, </l>
+	<l id="1316">Douter que ce maraud fut un Suisse effectif :</l>
+	<l id="1317">Ou croire que Climène aurait eu l'artifice, </l>
+	<l id="1318">D'introduire un valet de son galant pour Suisse ;</l>
+	<l id="1319">Et moi qui m'y fiais j'étais en bonne main,</l>
+	<l id="1320">Ah ! Je vais... Non mettons la partie à demain : </l>
+	<l id="1321">Il est tard je prétends en évitant sa vue ;</l>
+	<l id="1322">Laisser jusqu'à ce temps rasseoir ma bile émue :</l>
+	<l id="1323">Et pour passer en paix le reste de la nuit,</l>
+	<l id="1324">Je vais me retirer dans ma chambre sans bruit.</l>
+</sp>
+</div2>
+</div1>
+<div1 type="acte" n="5"><head>ACTE V</head>
+<div2 type="scene" n="1"><head>SCÈNE PREMIÈRE. Béatrix, Le Basque.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1325">Quoi, tu voudrais encor soutenir le contraire ?  </l>
+	<l id="1326">L'effronterie est grande et je ne puis m'en taire.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1327">Oui, je te le soutiens, il a couché dehors, </l>
+	<l id="1328">Il n'est point revenu, j'en réponds corps pour corps.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1329" syll="9" part="i">Quoi notre Beauceron est dehors ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1329" syll="3" part="f">Oui, lui-même.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1330" syll="5" part="i">Il n'est point rentré ? </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1330" syll="1" part="m">Non.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1330" syll="6" part="f">L'impudence est extrême.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1331">Je gage contre toi que depuis hier au soir...</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1332">L'obstiné ! Je te dis que je le viens de voir :</l>
+	<l id="1333">Qu'il est dans le jardin tout seul qui se promène,</l>
+	<l id="1334">Et qu'il m'a demandé ce que faisait Climène.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1335" syll="3" part="i">Aujourd'hui ? </l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1335" syll="9" part="f">Oui, depuis un quart_d_heure de temps.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1336">Tu l'as vu si tu veux ; mais il n'est pas céans,</l>
+	<l id="1337">Car ici depuis hier il n'est entré personne,</l>
+	<l id="1338">Quoi que cette raison peut seule être fort bonne :</l>
+	<l id="1339">J'ajoute pour parler catégoriquement,</l>
+	<l id="1340">Que je n'ai pas quitté la porte d'un moment, </l>
+	<l id="1341">Que j'en ai toujours eu la clef dedans ma poche,</l>
+	<l id="1342">Qu'on ne peut justement m'en faire de reproche,</l>
+	<l id="1343">Que ce fou que tu viens dis tu de rencontrer,</l>
+	<l id="1344">Ne s'est pas seulement présenté pour entrer,</l>
+	<l id="1345">Que tu m'en fais ici des plaintes inutiles,</l>
+	<l id="1346">Et que s'il est entré c'est par dessus les tuiles,</l>
+	<l id="1347">Tu peux dire à présent tout ce que tu voudras.</l>
+</sp>
+<sp stage="pull/location" who="BÉATRIX"><speaker>BÉATRIX, le menant par le bras vers le jardin.</speaker>
+	<l id="1348">Toujours même chanson ? Ma foi tu le verras,</l>
+	<l id="1349">Ce n'est que par tes yeux que je veux te confondre :</l>
+	<l id="1350" syll="6" part="i">Le voici qu'en dis tu. </l>
+</sp>
+</div2>
+<div2 type="scene" n="2"><head>SCÈNE II. Le Beauceron, Béatrix, Le Basque.</head>
+<sp stage="watc" who="LE BASQUE"><speaker>LE BASQUE. le voyant.</speaker>
+	<l id="1350" syll="6" part="f">Je n'ai rien à répondre ;</l>
+	<l id="1351">Je vois qu'il est entré, mais je ne sais par où,</l>
+	<l id="1352">Sans doute ce sera pendant que j'étais saoul.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1353">Allez voir si Climène à présent est visible,</l>
+	<l id="1354">Et lui dites en cas qu'elle soit accessible :</l>
+	<l id="1355">Que je veux lui parler, et voudrais bien savoir, </l>
+	<l id="1356">S'il faut que je l'attende, ou si je l'irai voir ;</l>
+<stage type="away">Le Suisse y voulant aller.</stage>
+	<l id="1357">Je parle à Béatrix laissez-la faire Suisse.</l>
+</sp>
+</div2>
+<div2 type="scene" n="3"><head>SCÈNE III. Le Beauceron, Le Basque.</head>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1358">Chi ly veut moi tout jour rendre à vou bon service. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1359">Eh je m'en doute bien, ah ! L'effronté coquin !</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1360">Chil tir quen tiri point sty lotry que timain. </l>
+	<l id="1361">Tout que vous ly tir moi je lafre fait tout comme ;</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1362">Vous êtes je le sais un fort joli jeune-homme.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1363">Lentry point dy Monser mon foi dans sty maison,</l>
+	<l id="1364" syll="6" part="i">Chil servir pien mon maître.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1364" syll="6" part="f">Oui, vous avez raison,</l>
+	<l id="1365">Fort bien, fut-il jamais une telle insolence ! </l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1366" syll="9" part="i">Chil servir tout jour vou di même.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1366" syll="3" part="f">Je le pense,</l>
+	<l id="1367">Il n'est pas malaisé je vous crois sans prier.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1368" syll="4" part="i">Chy li fair moi...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1368" syll="8" part="f">Morbleu c'en est trop endurer,</l>
+	<l id="1369" syll="4" part="i">S'il ne se tait...</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1369" syll="6" part="f">Chil feut fair moi vou souvenance. </l>
+</sp>
+<sp stage="slap" who="LE BEAUCERON"><speaker>LE BEAUCERON, lui donnant un soufflet.</speaker>
+<note type="L">Babil : Abondance de paroles faciles et sans importance. [L]</note>
+	<l id="1370">Tiens de tant de babil voilà la récompense ? </l>
+<stage type="aparte">À part.</stage>
+	<l id="1371">C'est sur mes vingt_Louis toujours en rabattant.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1372" syll="3" part="i">Ô Monser.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1372" syll="9" part="f">Qu'on se taise ou j'en [re]donne autant,</l>
+	<l id="1373">Mais je vois avancer Béatrix et Climène.</l>
+</sp>
+</div2>
+<div2 type="scene" n="4"><head>SCÈNE IV. Le Beauceron, Climène, Le Basque, Béatrix.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1374">Je ne prétendais pas vous donner tant de peine :</l>
+	<l id="1375">Mais puis que vous voilà, donnez nous deux fauteuils, </l>
+<stage type="toward">Au Suisse.</stage>
+	<l id="1376" syll="6" part="i">Montrez-nous les talons.</l>
+<stage type="toward">À Béatrix.</stage>
+	<l id="1376" syll="6" part="f">Et vous laissez-nous seuls.</l>
+</sp>
+</div2>
+<div2 type="scene" n="5"><head>SCÈNE V. Le Beauceron, Climène, Le Beauceron.</head>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1377">Approchez-vous Climène, et prenez votre place,</l>
+	<l id="1378">Je prétends vous parler, et vous voir face à face,</l>
+	<l id="1379">De ce que je dirai tâchez à profiter.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1380">Parlez, vous me voyez preste à vous écouter. </l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1381">Je ne sais si mon air mon humeur ou ma mine,</l>
+	<l id="1382">Vous forcent à vouloir n'être que ma cousine ;</l>
+	<l id="1383">Ou si nature enfin ne m'a pas honoré,</l>
+	<l id="1384">De prendre pour me faire un moule à votre gré ;</l>
+	<l id="1385">Si trop laid à vos yeux, ou trop vieux quoi que riche, </l>
+	<l id="1386">De tendresse pour nous votre coeur est né chiche,</l>
+	<l id="1387">Ni même si j'en dois être bien-aise ou non.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1388" syll="3" part="i">Vous savez...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1388" syll="9" part="f">Tope_à_tout, mais vous trouverez bon,</l>
+	<l id="1389">Sans m'échauffer le sang, que plus franc que les autres,</l>
+	<l id="1390">Après mes vérités je vous dise les vôtres ; </l>
+	<l id="1391">Et que dans ce discours me servant de ce droit,</l>
+	<l id="1392">Nous nous voyions tous deux par notre bel endroit ;</l>
+	<l id="1393">Étant votre cousin, et presque à vous, je pense </l>
+	<l id="1394">Pouvoir faire avec vous entière confidence ;</l>
+	<l id="1395">Et puisqu'enfin je puis ne vous déguiser rien, </l>
+	<l id="1396">Vous êtes une gueuse, et vous le savez bien,</l>
+	<l id="1397">Quoi que dedans mon lit je veuille vous admettre,</l>
+	<l id="1398">Vous n'avez pas valant l'habit qu'on vous voit mettre,</l>
+	<l id="1399">Et vous êtes enfin malgré votre coquet,</l>
+	<l id="1400">Aussi pauvre en bon sens comme riche en caquet ; </l>
+	<l id="1401">Votre père eut du bien, mais enfin votre mère ;</l>
+	<l id="1402">Pour payer ses galants ne se l'épargna guère,</l>
+	<l id="1403">Car vous n'ignorez pas qu'elle écoutait un peu,</l>
+	<l id="1404">Et que sur ce chapitre elle a joué beau jeu ;</l>
+	<l id="1405">Que cent fois sur ce point il eut bruit avec elle, </l>
+	<l id="1406">Qu'avant que de mourir il en avait dans l'aile,</l>
+	<l id="1407">Et que ce cher cousin plein d'un juste soupçon,</l>
+	<l id="1408">Doutait que vous fussiez même de sa façon.</l>
+	<l id="1409">Que plusieurs soutenaient, et donnaient même preuve,</l>
+	<l id="1410">Qu'encore qu'il fut mort elle n'était pas veuve : </l>
+	<l id="1411">Que l'amour seul avait l'un et l'autre enrôlé,</l>
+	<l id="1412">Et que jamais l'hymen ne s'en était mêlé.</l>
+	<l id="1413">Je pourrais croire enfin qu'un coeur pour nous de glace,</l>
+	<l id="1414">A l'exemple d'autrui pourrait chasser de race,</l>
+	<l id="1415">Ou craindre avec raison que l'on ne le surprit : </l>
+	<l id="1416">Ce scrupule pouvait m'embarrasser l'esprit,</l>
+	<l id="1417">Cependant, ébloui d'une lumière fausse,</l>
+	<l id="1418">Mon coeur pour se donner vient du fond de la Beauce ;</l>
+	<l id="1419">J'abandonne pour vous sans me faire prier,</l>
+	<l id="1420">Le soin de mes dindons, et de mon colombier : </l>
+	<l id="1421">Pour me donner à vous, je renonce à l'hommage,</l>
+	<l id="1422">Qu'un paysan naïf me rend dans mon village ;</l>
+	<l id="1423">Le désir de vous voir, sacrifie à l'amour,</l>
+	<l id="1424">Mes vaches, mes moutons, toute ma basse-cour,</l>
+	<l id="1425">Chéri dans le pays, respecté comme un Prince,  </l>
+	<l id="1426">Et plus noble dix fois qu'aucun de la Province,</l>
+	<l id="1427">Riche, propre, galant, bien fait, adroit à tout ;</l>
+	<l id="1428">À me voir votre époux ma bonté se résout ;</l>
+	<l id="1429">En vain pour l'empêcher quelqu'un veut s'entremettre,</l>
+	<l id="1430">Rien ne peut m'ébranler, et ma flamme vient mettre, </l>
+	<l id="1431">D'un noble Beauceron le coeur à vos genoux,</l>
+	<l id="1432">C'était beaucoup pour moi, ce n'était rien pour vous :</l>
+	<l id="1433">Vous savez bien de plus notre chère cousine,</l>
+	<l id="1434">Que depuis quatre mois la noblesse voisine,</l>
+	<l id="1435">M'a mille fois parlé d'une rare beauté, </l>
+	<l id="1436">Au diable l'un que j'ai seulement écouté ;</l>
+	<l id="1437">Ce n'était rien encor, je savais par avance,</l>
+	<l id="1438">Qu'à toute heure aux galants vous donniez audience ;</l>
+	<l id="1439">Qu'avec eux vous étiez toujours je ne sais où,</l>
+	<l id="1440">Que tantôt à Boulogne, et tantôt à Saint_Cloud : </l>
+	<l id="1441">Ou pour courir ailleurs vous étiez preste et prompte,</l>
+	<l id="1442">Que vous en receviez des présents à bon compte,</l>
+	<l id="1443">Qu'un certain Chevalier vous fit longtemps la cour,</l>
+	<l id="1444">Qu'il vous rendait visite au moins trois fois par jour :</l>
+	<l id="1445">Qu'après vous aviez fait une nouvelle intrigue, </l>
+	<l id="1446">Avec un financier moins puissant que prodigue,</l>
+	<l id="1447">À force de _Louis dans votre coeur placé,</l>
+	<l id="1448">Qui depuis...Mais enfin laissons-là le passé ;</l>
+	<l id="1449">C'étaient d'honnêtes gens, ils étaient pleins de flamme,</l>
+	<l id="1450">Le Financier est mort, Dieu veuille avoir son âme. </l>
+	<l id="1451">Quoi que tant de raisons dussent me rebuter,</l>
+	<l id="1452">Je me flattais toujours de vous décoqueter :</l>
+	<l id="1453">De rendre votre humeur à mon humeur conforme,</l>
+	<l id="1454">D'introduire chez vous doucement la reforme,</l>
+	<l id="1455">Pour en venir à bout je n'ai rien négligé, </l>
+	<l id="1456">En argus près de vous je me suis érigé,</l>
+	<l id="1457">Pour vous plaire, et pouvoir vous détacher du reste, </l>
+	<l id="1458">J'ai fait de la dépense et je me suis fait leste.</l>
+	<l id="1459">J'ai voulu vous donner un époux sans défaut,</l>
+	<l id="1460">Acheter votre coeur dix fois plus qu'il ne vaut : </l>
+	<l id="1461">Vous rendre de mes soins le témoin oculaire,</l>
+	<l id="1462">Voilà ce que j'ai fait, en voici le salaire ;</l>
+	<l id="1463">Espérant sous l'Hymen vous aimer but à but,</l>
+	<l id="1464">Vous m'avez prétendu donner un substitut :</l>
+	<l id="1465">Mitonner un galant, qui rendit par sa ligue, </l>
+	<l id="1466">Notre hymen compatible avec un peu d'intrigue ;</l>
+	<l id="1467">Et dont l'ardeur enfin secondant vos désirs,</l>
+	<l id="1468">Peut doubler votre époux ainsi que vos plaisirs.</l>
+	<l id="1469">Ma présence troublant votre galanterie,</l>
+	<l id="1470">Vous avez de concert fait une loterie, </l>
+	<l id="1471">Afin que votre coeur pour l'amant adouci,</l>
+	<l id="1472">Peut avoir un prétexte à l'introduire ici.</l>
+	<l id="1473">Puis poussant contre moi plus avant l'artifice,</l>
+	<l id="1474">D'un Basque son valet, vous avez fait un Suisse,</l>
+	<l id="1475">Vos pièges dans lesquels je suis presque tombé, </l>
+	<l id="1476">L'ont mis de Basque en Suisse, et de Suisse en abbé ;</l>
+	<l id="1477">Et vous avez enfin employant toutes choses,</l>
+	<l id="1478">Comme les Dieux défunts fait des métamorphoses.</l>
+	<l id="1479">Par ce cuistre aposté me prenant pour un sot,</l>
+	<l id="1480">Vous m'avez fait courir après l'ombre d'un lot, </l>
+	<l id="1481">Cependant que tous deux ayant l'amour pour guide,</l>
+	<l id="1482">Riez de ma sottise et preniez le solide :</l>
+	<l id="1483">Vous m'avez de concert avec cet imposteur,</l>
+	<l id="1484">Escroqué vingt_Louis qui me tiennent au coeur :</l>
+	<l id="1485">Par un fourbe qui n'a que vos feux pour ressource, </l>
+	<l id="1486">Vous avez fait porter cette botte à ma bourse,</l>
+	<l id="1487">Et m'avez fait enfin sans même balancer,</l>
+	<l id="1488">Payer le violon qui vous faisait danser.</l>
+	<l id="1489">A-t-on jamais parlé de trahisons si noires !</l>
+	<l id="1490">Parlez et dites-moi si j'ai de bons mémoires, </l>
+	<l id="1491">Et si je puis de vous m'être informé sans fruit. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1492">Je ne sais qui vous peut avoir si bien instruit :</l>
+	<l id="1493">Mais vous deviez enfin donner moins de créance,</l>
+	<l id="1494">Aux bruits que contre moi sème la médisance ;</l>
+	<l id="1495">Et faire en ma faveur ce que j'ai fait pour vous, </l>
+	<l id="1496">Sur tout si vous songez à vous voir mon époux :</l>
+	<l id="1497">Quand de vos ennemis la langue médisante,</l>
+	<l id="1498">M'a dit que vous étiez le fils d'une servante,</l>
+	<l id="1499">Que votre père avait depuis plus de quinze_ans :</l>
+	<l id="1500">Que vous en aviez dix pour le moins dans le temps, </l>
+	<l id="1501">Qu'avec elle il voulut contracter mariage,</l>
+	<l id="1502">Je ne vous en ai pas méprisé davantage.</l>
+	<l id="1503">De ces traits, quoi que vrais je vous défendais bien,</l>
+	<l id="1504">Et je disais partout que je n'en croyais rien ;</l>
+	<l id="1505">Je pouvais espérer de vous la même chose, </l>
+	<l id="1506">Vous ne l'avez pas fait, mon malheur en est cause ;</l>
+	<l id="1507">Passons au grand effort que vous faites pour moi,</l>
+	<l id="1508">Votre coeur dites-vous me destinant sa foi,</l>
+	<l id="1509">Ébloui de l'éclat d'une lumière fausse,</l>
+	<l id="1510">Pour se rendre à Paris vient du fond de la Beauce : </l>
+	<l id="1511">Abandonne pour moi sans se faire prier,</l>
+	<l id="1512">Le soin de ses dindons et de son colombier,</l>
+	<l id="1513">Certes l'effort est grand, et je suis une bête,</l>
+	<l id="1514">Je me devais aller jeter à votre tête :</l>
+	<l id="1515">Chercher à travers champs un époux au hasard, </l>
+	<l id="1516">Déterrer dans la Beauce un singe campagnard ;</l>
+	<l id="1517">Et prendre pour époux errante à l'aventure,</l>
+	<l id="1518">Quelque brute qui n'eut d'homme que la figure.</l>
+	<l id="1519">J'en conviens, mais enfin les filles à Paris</l>
+	<l id="1520">Ne sont pas à ce point avides de maris ; </l>
+	<l id="1521">Je viens à ces grands biens que sans cesse on me vante,</l>
+	<l id="1522">Les quinze_mille_francs que vous avez de rente,</l>
+	<l id="1523">Sont-ils en font de terre, on sait tout votre bien, </l>
+	<l id="1524">Pour six ou sept d'accord, pour quinze il n'en est rien ;</l>
+	<l id="1525">Les huit ou neuf de plus ne sont qu'une chimère, </l>
+	<l id="1526">Que pour vous faire honneur votre esprit vous rend chère :</l>
+	<l id="1527">Car comme sur  point mille gens nous ont dit :</l>
+	<l id="1528" syll="8" part="i">En quoi consistent-ils ? Parlez ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1528" syll="4" part="f">En fonds d'esprit,</l>
+	<l id="1529">Le voilà le trésor portatif que personne</l>
+	<l id="1530">Ne vous saurait ôter, que le Ciel seul nous donne : </l>
+	<l id="1531">Qu'on doit plus que ses biens priser avec raison ;</l>
+	<l id="1532" syll="3" part="i">Et qu'on peut...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1532" syll="9" part="f">En ce cas votre conte est fort bon ;</l>
+	<l id="1533">Vous vous plaigniez de quoi j'ai souffert compagnie :</l>
+	<l id="1534">Sans la société de quoi nous sert la vie ?</l>
+	<l id="1535">Ce plaisir innocent m'a toujours semblé doux ; </l>
+	<l id="1536">Mais personne n'en a si mal jugé que vous ;</l>
+	<l id="1537">Notre sexe à mon sens deviendrait fort à plaindre,</l>
+	<l id="1538">S'il fallait qu'un critique eut droit de nous contraindre ;</l>
+	<l id="1539">Et qu'un nombre de sots dont il est en tout temps,</l>
+	<l id="1540">Nous privât du plaisir de voir d'honnêtes gens ; </l>
+	<l id="1541">Ce serait approuvant cette belle maxime,</l>
+	<l id="1542">De l'orgueil des censeurs se faire la victime ;</l>
+	<l id="1543">Faire avec son repos un divorce ennuyeux,</l>
+	<l id="1544">Et se sacrifier à la peur qu'on a d'eux.</l>
+	<l id="1545">Aussi malgré l'effort qu'a fait la médisance, </l>
+	<l id="1546">Ses traits n'ont eu sur vous qu'une faible puissance ;</l>
+	<l id="1547">Et n'ont pu jusqu'ici dégageant votre foi,</l>
+	<l id="1548">Vous ôter le désir de vous donner à moi ;</l>
+	<l id="1549">Ce sont là tous vos soins ; à l'égard du salaire,</l>
+	<l id="1550">Qu'ils ont eu, je prétends aussi vous satisfaire. </l>
+	<l id="1551">Tandis que votre amour cherche à se signaler, </l>
+	<l id="1552">Léandre, car c'est lui dont vous voulez parler,</l>
+	<l id="1553">Avec moi de concert, emploie l'artifice,</l>
+	<l id="1554">Pour me voir, je l'écoute à votre préjudice,</l>
+	<l id="1555">S'étonne-t-on après les soins qu'il m'a rendus, </l>
+	<l id="1556">S'il le mérite mieux que je l'estime plus,</l>
+	<l id="1557">Il est respectueux, vous êtes brusque et sombre,</l>
+	<l id="1558">Léandre a du bon sens, vous n'en avez que l'ombre ;</l>
+	<l id="1559">Il est discret soumis, vous êtes fier choquant,</l>
+	<l id="1560">Il sent son noble, et vous votre homme de néant : </l>
+	<l id="1561">On le prend aux habits dont il pare sa taille,</l>
+<note type="L">Antiquaille : Chose antique de peu de valeur. [L]</note>
+	<l id="1562">Pour un homme du temps, vous pour une antiquaille,</l>
+	<l id="1563">S'il n'a pas tant de bien ce n'est pas un défaut ;</l>
+	<l id="1564" syll="3" part="i">Qui détruise...</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON, se levant.</speaker>
+	<l id="1564" syll="9" part="f">En voilà tout autant qu'il en faut,</l>
+	<l id="1565">Trêve de parallèle, ainsi notre cousine </l>
+	<l id="1566">Vous aimeriez donc mieux votre idole blondine ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1567">Il est vrai je l'écoute, et j'approuve son feu,</l>
+	<l id="1568">Je l'aime, et je veux bien vous en faire l'aveu.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1569">Je vais puis qu'à ce point sa flamme vous est chère,</l>
+	<l id="1570">En dire sur le champ deux mots à votre mère, </l>
+	<l id="1571">Lui conter vos amours, lui vanter votre choix,</l>
+	<l id="1572">Et j'espère devant qu'il soit trois fois les Rois :</l>
+	<l id="1573">Qu'il en sera parlé, donnez vous patience.</l>
+</sp>
+</div2>
+<div2 type="scene" n="6"><head>SCÈNE VI.</head>
+<sp stage="alone" who="CLIMÈNE"><speaker>CLIMÈNE, seule.</speaker>
+	<l id="1574">On va tout exiger de mon obéissance, </l>
+	<l id="1575">Et l'on va me forcer... Ah Béatrix sais-tu ?... </l>
+</sp>
+</div2>
+<div2 type="scene" n="7"><head>SCÈNE VII. Béatrix, Climène.</head>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1576">Je sais tout comme vous car j'ai tout entendu.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1577">Enfin mon malheur veut que je perde Léandre,</l>
+	<l id="1578">Au nom de mon époux il ne peut plus prétendre :</l>
+	<l id="1579">Ma mère, et ce cousin, qui me veut malgré moi,</l>
+	<l id="1580">Par de nouveaux serments vont engager ma foi, </l>
+	<l id="1581">Il y court, et tu viens d'entendre sa menace.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1582">Je me moquerais bien d'eux deux en votre place :</l>
+	<l id="1583">Oui, je me lasserais d'avoir les bras liés,</l>
+	<l id="1584">Une fois c'est pour vous que vous vous mariez,</l>
+	<l id="1585">Votre mère le veut, on me la baille belle,</l>
+	<l id="1586">S'il est tant à son gré que ne l'épouse-t-elle.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1587">Mais pour t'en dispenser qu'est-ce que tu ferais.</l>
+</sp>
+<sp who="BÉATRIX"><speaker>BÉATRIX.</speaker>
+	<l id="1588">En quatre mots voilà ce que je lui dirais,</l>
+	<l id="1589">Qu'on me laisse en repos, je n'aime que Léandre,</l>
+	<l id="1590">Je hais le Beauceron, qu'il s'aille faire pendre. </l>
+</sp>
+</div2>
+<div2 type="scene" n="8"><head>SCÈNE VIII. Climène, Béatrix, Le Basque.</head>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1591" syll="3" part="i">Mon Maître...</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1591" syll="3" part="m">Que veut-il ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1591" syll="6" part="f">Me fait vous demander,</l>
+	<l id="1592" syll="6" part="i">S'il peut vous venir voir.</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1592" syll="6" part="f">Dis lui qu'il peut entrer.</l>
+</sp>
+</div2>
+<div2 type="scene" n="9"><head>SCÈNE IX. Climène, Béatrix.</head>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1593">En vain j'empêcherais son amour de paraître, </l>
+	<l id="1594">C'est la dernière fois qu'il me verra peut-être ;</l>
+	<l id="1595">Le plus sévère honneur peut permettre en ce jour, </l>
+	<l id="1596">De donner ce dernier moment à notre amour.</l>
+</sp>
+</div2>
+<div2 type="scene" n="10"><head>SCÈNE X. Léandre, Climène, Le Basque, Béatrix.</head>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1597">Rien ne peut plus flatter ma flamme ni la vôtre,</l>
+	<l id="1598">Léandre, pour époux on m'en destine un autre :</l>
+	<l id="1599">Ce cousin prêtent l'être ; il sait tout aujourd'hui,</l>
+	<l id="1600">Ce que nous avons fait pour nous et contre lui, </l>
+	<l id="1601">Ce sont des trahisons qu'il nomme sans exemples,</l>
+	<l id="1602">Après m'en avoir fait des reproches fort amples,</l>
+	<l id="1603">Et m'avoir de vos feux fait faire un libre aveu,</l>
+	<l id="1604">Il est rentré disant que devant qu'il soit peu,</l>
+	<l id="1605">Il en sera parlé, qu'il allait voir ma mère,</l>
+	<l id="1606">Vous savez ce qu'il faut hélas ! Que j'en espère.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1607">Quel revers si soudain que je n'ai pu prévoir,</l>
+	<l id="1608">Peut en si peu de temps détruire tant d'espoir ?</l>
+	<l id="1609">Mon malheur à mes feux incessamment s'oppose.</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1610">J'ai bien vu dès tantôt qu'il savait quelque chose. </l>
+	<l id="1611" syll="6" part="i">Et j'en aurais juré.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1611" syll="6" part="f">Par qui l'as tu donc su ?</l>
+</sp>
+<sp who="LE BASQUE"><speaker>LE BASQUE.</speaker>
+	<l id="1612">Par un fort grand soufflet Monsieur que j'ai reçu,</l>
+	<l id="1613">J'ai bien vu qu'il cherchait à me faire querelle.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1614">Si pour vous à ce point votre mère est cruelle,</l>
+	<l id="1615">Et s'obstine à vouloir vous donner cet époux, </l>
+	<l id="1616">Que ferez-vous Madame, hélas vous tairez-vous ?</l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1617">Vous savez à quel point ma mère est absolue,</l>
+	<l id="1618">Il faudra l'épouser si la chose est conclue.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1619">Quoi jusqu'à cet effort votre coeur peut aller ?</l>
+	<l id="1620">On ose vous contraindre et vous n'osez parler ? </l>
+	<l id="1621">Madame, et tout l'espoir qui flattait ma constance,</l>
+	<l id="1622">Doit se voir aujourd'hui détruit par ce silence ?</l>
+	<l id="1623">Ah ! Puisque votre amour est si faible pour moi,</l>
+	<l id="1624">Faites ce Campagnard Maistre de votre foi,</l>
+	<l id="1625">Du nom de votre époux favorisez un autre, </l>
+	<l id="1626">Mon amour aussi bien est trop grand pour le vôtre.</l>
+	<l id="1627">Adieu vous me voyez pour la dernière fois,</l>
+	<l id="1628">Obéissez Madame, et faites votre choix.</l>
+</sp>
+</div2>
+<div2 type="scene" n="11"><head>SCÈNE XI. Le Beauceron, Léandre, Le Basque, Béatrix, Climène.</head>
+<sp stage="coostume" who="LE BEAUCERON"><speaker>LE BEAUCERON, en habit de Campagne.</speaker>
+	<l id="1629">Léandre, revenez, parlons de votre flamme, </l>
+<stage type="toward">À Climène.</stage>
+	<l id="1630">Vous aimez ce Monsieur, vous vous aimez Madame, </l>
+	<l id="1631">Il vous aime beaucoup, vous en êtes chéri,</l>
+	<l id="1632">Si le coeur vous en dit vous serez son mari ;</l>
+	<l id="1633">Sa mère ayant appris votre ardeur mutuelle,</l>
+	<l id="1634">Veut bien que vous soyez l'époux de cette belle ;</l>
+	<l id="1635">Et pour moi qui m'étais chargé de ce souci, </l>
+	<l id="1636">De peur d'être cocu je le veux bien aussi.</l>
+	<l id="1637">Je ne me pique pas d'être à ce point commode,</l>
+	<l id="1638">Pour Monsieur qui prétend toujours être à la mode,</l>
+	<l id="1639">Il peut tenter fortune, et je le tiens bien fin,</l>
+	<l id="1640" syll="4" part="i">S'il s'en sauve. </l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1640" syll="6" part="f">Je crains peu ce danger,</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1640" syll="2" part="f">Enfin,</l>
+	<l id="1641">Quoi que vous en disiez elle en est la maîtresse.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1642">Quel bonheur aujourd'hui vous rend à ma tendresse ? </l>
+	<l id="1643">Mais enfin quel motif vous fait changer d'habits.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1644">C'est Monsieur que je vais partir pour mon pays ;</l>
+	<l id="1645">J'ai conçu pour Paris une haine mortelle, </l>
+	<l id="1646">Et mon front vient ici de l'échapper trop belle,</l>
+	<l id="1647">Je fuis ce maudit lieu de coquettes farci,</l>
+	<l id="1648">Et ne suis plus si sot que de rester ici :</l>
+	<l id="1649">Les filles à Paris sont pour nous trop savantes,</l>
+	<l id="1650">Il faut des gens galants, pour des filles galantes, </l>
+	<l id="1651">Et je m'en tiens au noeud de consanguinité ;</l>
+	<l id="1652">Je vais dire au pays comme l'on m'a traité ;</l>
+	<l id="1653">Et je me trompe fort quoi qu'il sente de flamme,</l>
+	<l id="1654">Si jamais Beauceron vient ici prendre femme.</l>
+</sp>
+<sp who="CHAMPAGNE"><speaker>CHAMPAGNE.</speaker>
+	<l id="1655">Votre cheval Monsieur, et votre postillon, </l>
+	<l id="1656" syll="3" part="i">Sont là-bas.</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1656" syll="3" part="m">Serviteur.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1656" syll="6" part="f">Comment c'est tout de bon ?</l>
+	<l id="1657">Quoi vous ne verriez pas ce qu'amour nous destine ?</l>
+</sp>
+<sp who="LE BEAUCERON"><speaker>LE BEAUCERON.</speaker>
+	<l id="1658">Non je vous en réponds ; jusqu'au revoir cousine.</l>
+</sp>
+</div2>
+<div2 type="scene" n="12"><head>SCÈNE DERNIÈRE. Léandre, Climène, Le Basque, Béatrix.</head>
+<sp stage="laugh" who="LÉANDRE"><speaker>LÉANDRE, après avoir ri.</speaker>
+	<l id="1659" syll="6" part="i">Allons voir votre mère. </l>
+</sp>
+<sp who="CLIMÈNE"><speaker>CLIMÈNE.</speaker>
+	<l id="1659" syll="6" part="f">Et le reste du jour,</l>
+	<l id="1660">Puisqu'elle veut enfin approuver notre amour, </l>
+	<l id="1661">Nous pourrons, empêchant que le peuple ne crie,</l>
+	<l id="1662">Par divertissement tirer la loterie.</l>
+</sp>
+<sp who="LÉANDRE"><speaker>LÉANDRE.</speaker>
+	<l id="1663">Et quand de notre amour l'hymen sera le prix,</l>
+	<l id="1664">Il faudra marier le Basque et Béatrix.</l>
+</sp>
+</div2>
+</div1>
+</body>
+</text>
+</TEI>
