@@ -47,17 +47,17 @@
 		<castItem><role id="LE SERIN" sex="1" type="A" statut="serin" age='A' stat_amour='néant'>LE SERIN</role>, M. LESUEUR.</castItem>
 		<castItem><role id="LE CHAT-HUANT" sex="1" type="A" statut="chat-huant" age='A' stat_amour='néant'>LE CHAT-HUANT</role>, M. MARCHAND.</castItem>
 		<castItem><role id="LE DINDON" sex="1" type="A" statut="dindon" age='A' stat_amour='néant'>LE DINDON</role>, M. BORDIER.</castItem>
-		<castItem><role id="UN PETIT PERROQUET VERT" sex="1" type="A" statut="perroquet" age='E' stat_amour='néant'>UN PETIT PERROQUET VERT</role>, Le petit EDMOND.</castItem>
-		<castItem><role id="UN PETIT PERROQUET BLANC" sex="2" type="A" statut="perroquet" age='E' stat_amour='néant'>UN PETIT PERROQUET BLANC</role>, Le petit AUVIGNE.</castItem>
+		<castItem><role id="PERROQUET VERT" sex="1" type="A" statut="perroquet" age='E' stat_amour='néant'>UN PETIT PERROQUET VERT</role>, Le petit EDMOND.</castItem>
+		<castItem><role id="PERROQUET BLANC" sex="2" type="A" statut="perroquet" age='E' stat_amour='néant'>UN PETIT PERROQUET BLANC</role>, Le petit AUVIGNE.</castItem>
 		<castItem><role id="FRANCINETTE" sex="2" type="A" statut="poule" age='A' stat_amour='néant'>FRANCINETTE</role>, poule blanche, Melle MACÉ.</castItem>
 		<castItem><role id="UNE HIRONDELLE" sex="2" type="A" statut="" age='A' stat_amour='néant'>UNE HIRONDELLE</role>, Melle WOLFF.</castItem>
 		<castItem><role id="DEUXIÈME HIRONDELLE" sex="2" type="A" statut="" age='A' stat_amour='néant'>DEUXIÈME HIRONDELLE</role>, Melle JENNY.</castItem>
 		<castItem><role id="TROISIÈME HIRONDELLE" sex="2" type="A" statut="" age='A' stat_amour='néant'>TROISIÈME HIRONDELLE</role>, Melle DELPHINE.</castItem>
-		<castItem><role id="UN COCHER" sex="1" type="A" statut="cocher" age='A' stat_amour='néant'>UN COCHER</role>, M. MANTE.</castItem>
+		<castItem><role id="LE COCHER" sex="1" type="A" statut="cocher" age='A' stat_amour='néant'>UN COCHER</role>, M. MANTE.</castItem>
 		<castItem><role id="CORMORAN" sex="1" type="A" statut="cormoran" age='A' stat_amour='néant'>CORMORAN</role>, personnage muet.</castItem>
 		<castItem><role id="L'OIE" sex="2" type="A" statut="oie" age='A' stat_amour='néant'>L'OIE</role>, personnage muet.</castItem>
 		<castItem><role id="LA GRUE" sex="2" type="A" statut="grue" age='A' stat_amour='néant'>LA GRUE</role>, personnage muet.</castItem>
-		<castItem><role id="" sex="LA CHAUVE-SOURIS" type="A" statut="chauve-souris" age='A' stat_amour='néant'>LA CHAUVE SOURIS</role>, personnage muet.</castItem>
+		<castItem><role id="LA CHAUVE-SOURIS" sex="LA CHAUVE-SOURIS" type="A" statut="chauve-souris" age='A' stat_amour='néant'>LA CHAUVE SOURIS</role>, personnage muet.</castItem>
 		<castItem><role id="PERROQUETS" sex="1" type="A" statut="perroquet" age='A' stat_amour='néant'>PERROQUETS</role>, personnage muet.</castItem>
 		<castItem><role id="HIRONDELLES" sex="2" type="A" statut="hirondelle" age='A' stat_amour='néant'>HIRONDELLES</role>,  personnage muet.</castItem>
 	</castList>
@@ -367,7 +367,7 @@
 	<s id="2">Il ne serait pas fâché de goûter à voire cuisine ; il a fort appétit.</s>
 </p>
 </sp>
-<sp who=""><speaker>FRANCINRTIE.</speaker>
+<sp who="FRANCINETTE"><speaker>FRANCINETTE.</speaker>
 <p id="11">
 	<s id="1">Nous avons aussi le Coq.</s>
 </p>
@@ -515,7 +515,7 @@
 	<s id="4">Aussi, dans ce temps-là, l'appelait-on le char de l'État.</s>
 </p>
 </sp>
-<sp who=""><speaker>LE COCHER.</speaker>
+<sp who="LE COCHER"><speaker>LE COCHER.</speaker>
 <p id="6">
 	<s id="1">C'est toujours son nom...</s>
 </p>
@@ -601,7 +601,7 @@
 	<s id="2">N'allez pas verser !</s>
 </p>
 </sp>
-<sp who="turn"><speaker>MELONNINI, entrant du côté opposé.</speaker>
+<sp who="MELONNINI"><speaker>MELONNINI, entrant du côté opposé.</speaker>
 <p id="2">
 	<s id="1">Monsieur Jacquot, s'il vous plaît ?</s>
 </p>
@@ -628,8 +628,7 @@
 	<s id="2">Je suis exotique... </s>
 	<s id="3">Je m'appelle Melonnini !</s>
 </p>
-</sp>
-<sp who="sad"><speaker>Avec tristesse.</speaker>
+<stage>Avec tristesse.</stage>
 <p id="7">
 	<s id="1">J'ai le malheur d'habiter un pays qui vit encore en monarchie...</s>
 </p>
@@ -817,7 +816,7 @@
 </sp>
 </div2>
 <div2 type="scene" n="6"><head>SCÈNE VI. Les mêmes, Cascaret, Huit petits Perroquets.</head>
-<sp who="CHOEUR DES PERROQUETS"><speaker>CHOEUR DES PERROQUETS. </speaker>
+<sp who="PERROQUETS"><speaker>CHOEUR DES PERROQUETS. </speaker>
 <stage type="title">AIR de Roger Bontemps.</stage>
 	<l id="158">As-tu déjeuné, Jacquot ?</l>
 	<l id="159">— Oui, oui, oui, oui ! — De quoi ? — Du rôt.</l>
@@ -841,7 +840,7 @@
 	<s id="2">As-tu déjeuné, Jacquot ?</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="4">
 	<s id="1">Oui, oui, oui, oui, oui !</s>
 </p>
@@ -851,7 +850,7 @@
 	<s id="1">Et de quoi ?</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="6">
 	<s id="1">Du nez d'aristo.</s>
 </p>
@@ -875,7 +874,7 @@
 	<s id="1">As-tu été au club, Jacquot ?</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="10">
 	<s id="1">Oui, oui, oui, oui, oui !</s>
 </p>
@@ -885,7 +884,7 @@
 	<s id="1">Et qu'as-tu entendu, Jacquot ?</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="12">
 	<s id="1">À bas les tyrans, à bas les papas, à bas les mamans, à bat les enfants !</s>
 </p>
@@ -906,7 +905,7 @@
 	<s id="1">Jacquot, vive... allons... vive...</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="16">
 	<s id="1">Vive l'empereur... de la République!</s>
 </p>
@@ -930,7 +929,7 @@
 	<s id="7">Vive... vive la...</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="19">
 	<s id="1">Vive la république de l'empereur !</s>
 </p>
@@ -940,7 +939,7 @@
 	<s id="1">Non, c'est pas ça, voyons, vive...</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET VERT"><speaker>LE PERROQUET.</speaker>
 <p id="21">
 	<s id="1">Vive... le roi... démocratique et social !</s>
 </p>
@@ -1025,7 +1024,7 @@
 	<s id="1">Jacquot, vive la Ré...</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET BLANC.</speaker>
+<sp who="PERROQUET BLANC"><speaker>LE PERROQUET BLANC.</speaker>
 <p id="5">
 	<s id="1">Vive son altesse ! </s>
 	<s id="2">Vive monseigneur !</s>
@@ -1058,13 +1057,12 @@
 <p id="10">
 	<s id="1">Je veux bien essayer...</s>
 </p>
-</sp>
-<sp who="toward"><speaker>Au perroquet.</speaker>
+<stage>Au perroquet.</stage>
 <p id="11">
 	<s id="1">Tiens, mon petit Jacquot, voilà du bon su-sucre...</s>
 </p>
 </sp>
-<sp who="LE PERROQUET"><speaker>LE PERROQUET.</speaker>
+<sp who="PERROQUET BLANC"><speaker>LE PERROQUET.</speaker>
 <p id="12">
 	<s id="1">Vive son altesse ! </s>
 	<s id="2">Vive monseigneur ! </s>
@@ -1185,7 +1183,7 @@
 	<l id="193">Vous prétendez me faire croire</l>
 	<l id="194">Qu' ces papiers l'ont fait expirer !</l>
 </sp>
-<sp who=""><speaker>LA CANARD.</speaker>
+<sp who="LE CANARD"><speaker>LA CANARD.</speaker>
 	<l id="195">Dam' ! les comptes du Provisoire,</l>
 	<l id="196">C'est difficile à digérer...</l>
 	<l id="197">Ça ne peut pas se digérer!</l>
@@ -1222,7 +1220,7 @@
 	<l id="207">Vous conter du neuf et du beau.</l>
 <stage type="bis">Bis.</stage>
 </sp>
-<sp who=""><speaker>LES PERROQUETS.</speaker>
+<sp who="PERROQUETS"><speaker>LES PERROQUETS.</speaker>
 	<l id="208">As-tu déjeuné, Jacquot ?</l>
 	<l id="209">Oui, oui, oui, oui. — De quoi ? — Du rôt.</l>
 <stage type="bis">Bis. </stage>
@@ -1280,7 +1278,7 @@
 </p>
 <stage type="entrance/carry/drop/exit">Cormoran paraît portant quatre grandes baguettes surmontés chacune d'un écriteau ; il les plante en terre autour du miroir, puis se retire.</stage>
 </sp>
-<sp stage="read" who="PINCETOIT"><speaker>PINCETOIT, lisant le premier écriteau.</speaker>
+<sp stage="read" who="PINCETOUT"><speaker>PINCETOUT, lisant le premier écriteau.</speaker>
 <p id="3">
 	<s id="1">DROIT, non, c'est à dire FROID AU TRAVAIL.</s>
 </p>
@@ -1331,7 +1329,7 @@
 </sp>
 </div2>
 <div2 type="scene" n="10"><head>SCÈNE X. Pincetout caché, Le Serin, La Grue, L'Oie, Le Dindon.</head>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="LE SERIN, LA GRUE, L'OIE, LE DINDON"><speaker>CHOEUR.</speaker>
 <stage type="title">AIR.  Mire dans mes yeux.</stage>
 	<l id="252">Amis, le joli miroir,</l>
 	<l id="253">Voyez comme il brille !</l>
@@ -1434,7 +1432,7 @@
 	<s id="2">Au secours !</s>
 </p>
 </sp>
-<sp who=""><speaker>TOUS.</speaker>
+<sp who="LE SERIN, LA GRUE, L'OIE, LE DINDON"><speaker>TOUS.</speaker>
 <p id="8">
 	<s id="1">Au secours !</s>
 </p>
@@ -1464,7 +1462,7 @@
 <stage type="open">Ouvrant son sac: </stage>
 	<l id="299">Au sac ! Au sac ! Au sac !</l>
 </sp>
-<sp stage="wave" who="LES QUATRE PRISONNIERS"><speaker>LES QUATRE PRISONNIERS, se débattant.</speaker>
+<sp stage="wave" who="LE SERIN, LA GRUE, L'OIE, LE DINDON"><speaker>LES QUATRE PRISONNIERS, se débattant.</speaker>
 <p id="1">
 	<s id="1">Au secours ! </s>
 	<s id="2">Au secours 1</s>
@@ -1537,7 +1535,7 @@
 </sp>
 </div2>
 <div2 type="scene" n="13"><head>SCÈNE XIII. Les mêmes, Le Chat-huant, La Chauve-souris.</head>
-<sp who="LE CHAT-BUANT, LA CHAUVE-SOURIS"><speaker>LE CHAT-BUANT ET LA CHAUVE-SOURIS.</speaker>
+<sp who="LE CHAT-HUANT, LA CHAUVE-SOURIS"><speaker>LE CHAT-BUANT ET LA CHAUVE-SOURIS.</speaker>
 <stage type="title">AIR : Des premières armes du Diable.</stage>
 	<l id="307">Oiseau de la nuit,</l>
 	<l id="308">J'arrive sans bruit;</l>
@@ -1642,7 +1640,7 @@
 	<l id="332">Qui commenc' par la soustraction,</l>
 	<l id="333">Et finit par la soustraction.</l>
 </sp>
-<sp stage="toward" who="JACQCOT"><speaker>JACQCOT, au Chat-Huant.</speaker>
+<sp stage="toward" who="JACQUOT"><speaker>JACQCOT, au Chat-Huant.</speaker>
 <p id="14">
 	<s id="1">Pardon... </s>
 	<s id="2">Une simple question... </s>
@@ -1654,7 +1652,7 @@
 	<s id="1">De son salaire.</s>
 </p>
 </sp>
-<sp who=""><speaker>JACQCOT.</speaker>
+<sp who="JACQUOT"><speaker>JACQCOT.</speaker>
 <p id="16">
 	<s id="1">Je croyais que vous l'aviez aboli ?</s>
 </p>
@@ -1685,12 +1683,12 @@
 	<s id="1">Non transpiré en travaillant.</s>
 </p>
 </sp>
-<sp who=""><speaker>JACRUOT.</speaker>
+<sp who="JACQUOT"><speaker>JACRUOT.</speaker>
 <p id="22">
 	<s id="1">Est-ce là toute votre constitution ?</s>
 </p>
 </sp>
-<sp who=""><speaker>LE CHAT HUANT.</speaker>
+<sp who="LE CHAT-HUANT"><speaker>LE CHAT HUANT.</speaker>
 <p id="23">
 	<s id="1">Non pas ! </s>
 	<s id="2">Ce que je viens de vous dire, ce sont les lois organiques, mais voici la constitution.</s>
@@ -1724,7 +1722,7 @@
 	<s id="1">Auront des dents ?</s>
 </p>
 </sp>
-<sp who=""><speaker>LE CHAT HUANT.</speaker>
+<sp who="LE CHAT-HUANT"><speaker>LE CHAT HUANT.</speaker>
 <p id="30">
 	<s id="1">Non... </s>
 	<s id="2">Les poules, à l'avenir, ne pondront que des oeufs rouges, comme ceux que j'ai dans ma poche.</s>
@@ -1850,7 +1848,7 @@
 </sp>
 </div2>
 <div2 stage="carry" type="scene" n="15"><head>SCÈNE XV. Les mêmes, des Hirondelles, portant des rameaux verts.</head>
-<sp who="CHOEUR DES HIRONDELLES"><speaker>CHOEUR DES HIRONDELLES.</speaker>
+<sp who="HIRONDELLES"><speaker>CHOEUR DES HIRONDELLES.</speaker>
 <stage type="title">AIR : Voici venir les fileuses.</stage>
 	<l id="350">Les hirondelles légères</l>
 	<l id="351">Vous annoncent les beaux jours ;</l>
@@ -1881,7 +1879,7 @@
 	<s id="1">Et qu'avez vous fait pendant votre absence, mes gentilles hirondelles ?</s>
 </p>
 </sp>
-<sp who="SECONDE HIRONDELLE"><speaker>SECONDE HIRONDELLE.</speaker>
+<sp who="DEUXIÈME HIRONDELLE"><speaker>SECONDE HIRONDELLE.</speaker>
 <p id="3">
 	<s id="1">Oh ! </s>
 	<s id="2">Nous avons beaucoup voyagé...</s>
@@ -1892,7 +1890,7 @@
 	<s id="1">J'ai volé vers l'Amérique...</s>
 </p>
 </sp>
-<sp who="PREMIÈRE HIRONDELLE"><speaker>PREMIÈRE HIRONDELLE.</speaker>
+<sp who="UNE HIRONDELLE"><speaker>PREMIÈRE HIRONDELLE.</speaker>
 <p id="5">
 	<s id="1">Et moi vers l'Italie... </s>
 	<s id="2">Je me suis posée sur la coupole_de_Saint-Pierre... mes regards embrassaient toute la ville... </s>
@@ -1915,13 +1913,13 @@
 	<s id="2">Mais vous tenez toutes de verts rameaux...</s>
 </p>
 </sp>
-<sp who="SECONDE HIRONDELLE"><speaker>SECONDE HIRONDELLE.</speaker>
+<sp who="DEUXIÈME HIRONDELLE"><speaker>SECONDE HIRONDELLE.</speaker>
 <p id="7">
 	<s id="1">Oui... </s>
 	<s id="2">Des souvenirs de nos voyages...</s>
 </p>
 </sp>
-<sp who="PREMIÈRE HIRONDELLE"><speaker>PREMIÈRE HIRONDELLE.</speaker>
+<sp who="UNE HIRONDELLE"><speaker>PREMIÈRE HIRONDELLE.</speaker>
 <p id="8">
 	<s id="1">Et que nous rapportons en France.</s>
 </p>
@@ -1991,7 +1989,7 @@
 </lg>
 </poem>
 </sp>
-<sp who="together"><speaker>Ensemble.</speaker>
+<sp who="UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, JACQUOT"><speaker>Ensemble.</speaker>
 	<l id="419">Contre l'anarchie enfin tous</l>
 	<l id="420">Unissons nous,</l>
 	<l id="421">Du désordre brisons la chaîne !</l>
@@ -2009,8 +2007,9 @@
 </p>
 </sp>
 </div2>
-<div2 type="scene" n="16"><head>SCÈNE XVI. Les mêmes, Francinette, Tous les autres personnages d8 la pièce accourant de différents côtés.</head>
-<sp who="CHOEUR GÉNÉRAL"><speaker>CHOEUR GÉNÉRAL.</speaker>
+<div2 type="scene" n="16"><head>SCÈNE XVI.</head>
+<stage>Les mêmes, Francinette, Tous les autres personnages de la pièce accourant de différents côtés.</stage>
+<sp who="PINCETOUT, CASCARET, LE SERIN, LE DINDON, LE CHAT-HUANT, LE CANARD, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, MELONNINI, LE COCHER, PERROQUET VERT, PERROQUET BLANC"><speaker>CHOEUR GÉNÉRAL.</speaker>
 <stage type="title">AIR : Vive la réforme.</stage>
 	<l id="425">Mais quel accident ! Quel est ce bruit et ce tapage ?</l>
 	<l id="426">Que vient-il d'arriver à leur équipage ?</l>
@@ -2041,7 +2040,7 @@
 	<s id="1">Mais lequel enfin préférez-vous, ma petite France ?</s>
 </p>
 </sp>
-<sp who=""><speaker>TOUS.</speaker>
+<sp who="PINCETOUT, CASCARET, LE SERIN, LE DINDON, LE CHAT-HUANT, LE CANARD, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, MELONNINI, LE COCHER, PERROQUET VERT, PERROQUET BLANC"><speaker>TOUS.</speaker>
 <p id="4">
 	<s id="1">Oui, lequel ?</s>
 </p>
@@ -2076,12 +2075,12 @@
 	<l id="437">Gens d'honneur de tous les partis.</l>
 	<l id="438">N'ayez qu'un cri : Vive la France 1</l>
 </sp>
-<sp who="TOUS"><speaker>TOUS.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>TOUS.</speaker>
 	<l id="439">N'ayons qu'un cri ; Vive la France 1</l>
 </sp>
 </div2>
 <div2 type="vaudeville" n="17"><head>VAUDEVILLE FINAL.</head>
-<sp who="CHOEUR GÉNÉRAL"><speaker>CHOEUR GÉNÉRAL.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR GÉNÉRAL.</speaker>
 <stage type="title">Air : Hardi coureur. (Lorgnon.) :</stage>
 	<l id="440">Ouvrons, ouvrons aux beaux</l>
 	<l id="441">Oiseaux</l>
@@ -2096,7 +2095,7 @@
 	<l id="448">Ils savent bien qu' mettre la crosse en l'air</l>
 	<l id="449">Ce s'rait à bas mettre notre patrie !</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="450">Ouvrons, ouvrons aux beaux</l>
 	<l id="451">Oiseaux</l>
 	<l id="452">Notre volière</l>
@@ -2110,7 +2109,7 @@
 	<l id="458">Ne craignons rien : en Franc', comme au billard,</l>
 	<l id="459">Y aura toujours deux blanches contre un' rouge !</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="460">Ouvrons, ouvrons aux beaux</l>
 	<l id="461">Oiseaux</l>
 	<l id="462">Notre volière</l>
@@ -2124,7 +2123,7 @@
 	<l id="468">Votre principe en théorie est bon,</l>
 	<l id="469">Mais c' qui vous manque, hélas ! C'est la pratique !</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="470">Ouvrons, ouvrons aux beaux</l>
 	<l id="471">Oiseaux</l>
 	<l id="472">Notre volière</l>
@@ -2138,7 +2137,7 @@
 	<l id="478">N'fra pas d' chang'ments à la propriété...</l>
 	<l id="479">Il n' veut changer que les propriétaires.</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="480">Ouvrons, ouvrons aux beaux</l>
 	<l id="481">Oiseaux</l>
 	<l id="482">Notre volière</l>
@@ -2146,13 +2145,13 @@
 	<l id="484">Oiseaux méchants, envolez-vous,</l>
 	<l id="485">Ne faites plus vos nids chez nous !</l>
 </sp>
-<sp who=""><speaker>L'HIRONDELLE.</speaker>
+<sp who="UNE HIRONDELLE"><speaker>L'HIRONDELLE.</speaker>
 	<l id="486">À tous les maux la France s'exposa</l>
 	<l id="487">En nous criant trop fort : Viv' la réforme !</l>
 	<l id="488">Et maintenant, elle se sauvera</l>
 	<l id="489">En récriant plus fort : Viv' la réforme!</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="490">Ouvrons, ouvrons aux beaux</l>
 	<l id="491">Oiseaux</l>
 	<l id="492">Notre volière</l>
@@ -2166,7 +2165,7 @@
 	<l id="498">Mais de cet astre, oui, telle est la hauteur,</l>
 	<l id="499">Que ses rayons ne réchauffent personne.</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="500">Ouvrons, ouvrons aux beaux</l>
 	<l id="501">Oiseaux</l>
 	<l id="502">Notre volière</l>
@@ -2180,7 +2179,7 @@
 	<l id="508">Mais ce journal est descendu si bas.</l>
 	<l id="509">Que, désormais, il ne peut plus descendre !</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="510">Ouvrons, ouvrons aux beaux</l>
 	<l id="511">Oiseaux</l>
 	<l id="512">Notre volière</l>
@@ -2194,7 +2193,7 @@
 	<l id="518">Personn' ne doit entamer son magot...</l>
 	<l id="519">Car, tout entier, c'est nous qui voulons l'prendre t</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR.</speaker>
 	<l id="520">Ouvrons, ouvrons aux beaux</l>
 	<l id="521">Oiseaux</l>
 	<l id="522">Notre volière</l>
@@ -2209,7 +2208,7 @@
 	<l id="528">Mais nous ferons, malgré leurs coups de bec,</l>
 	<l id="529">Aux oiseaux roug's une guerre de plume.</l>
 </sp>
-<sp who="CHOEUR"><speaker>CHOEUR GÉNÉRAL.</speaker>
+<sp who="JACQUOT, PINCETOUT, MELONNINI, CASCARET, LE CANARD, LE SERIN, LE CHAT-HUANT, LE DINDON, PERROQUET VERT, PERROQUET BLANC, FRANCINETTE, UNE HIRONDELLE, DEUXIÈME HIRONDELLE, TROISIÈME HIRONDELLE, LE COCHER"><speaker>CHOEUR GÉNÉRAL.</speaker>
 	<l id="530">Ouvrons, ouvrons aux beaux</l>
 	<l id="531">Oiseaux</l>
 	<l id="532">Notre volière</l>
